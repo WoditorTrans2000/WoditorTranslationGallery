@@ -28,8 +28,8 @@
 27:Sufixo da Mensagem
 28: -----
 29: -----
-30:Arquivo do Fundo
-31:Arquivo da Nevoa 
+30:Arquivo de Fundo
+31:Arquivo de Nevoa 
 32: -----
 33:[L] BGM Atual
 34:[L] BGS Atual (Canal=Sys99)
@@ -53,7 +53,7 @@
 52:[L] Pasta de Dados
 53: -----
 54:[L] Última mensagem de erro 
-55:[L] Stacktrace do Evento 
+55:[L] Stacktrace de Evento 
 56: -----
 57:[P] Conteúdos na área de transferências
 58: -----

@@ -68,7 +68,7 @@ LANGUAGE LANG_JAPANESE, 0x1
     MENUITEM "&Manual (JP)",  32861
     MENUITEM "Guia Perfeito (JP)",  32872
     MENUITEM "Registro de alteração de comportamentos",  33073
-    MENUITEM "スタートガイドを開く",  33115
+    MENUITEM "Abrir Guia Inicial",  33115
   }
 }
 
@@ -867,7 +867,7 @@ FONT 9, "MS Shell Dlg"
    CONTROL "", 1201, "msctls_updown32", UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_ARROWKEYS | UDS_NOTHOUSANDS | WS_CHILD | WS_VISIBLE, 246, 119, 10, 12 
    CONTROL "", 1202, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 121, 114, 70, 107 
    CONTROL "Não se refira aos Dados", 1203, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 122, 102, 82, 10 
-   CONTROL "Crie um If Else", 1172, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 9, 129, 107, 11 
+   CONTROL "Crie um Else", 1172, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 9, 129, 107, 11
    CONTROL "é", -1, STATIC, SS_LEFT | WS_CHILD | WS_GROUP, 120, 86, 8, 9 
    CONTROL "Valores de referências de variáveis pode ser utilizado para [Números]", -1, STATIC, SS_RIGHT | WS_CHILD | WS_VISIBLE | WS_GROUP, 68, 4, 210, 9 
    CONTROL "", 1438, EDIT, ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 24, 28, 27, 12 
@@ -928,7 +928,7 @@ FONT 9, "MS Shell Dlg"
    CONTROL "", 1188, EDIT, ES_LEFT | ES_AUTOHSCROLL | ES_WANTRETURN | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 61, 103, 184, 12 
    CONTROL "", 1190, EDIT, ES_LEFT | ES_AUTOHSCROLL | ES_WANTRETURN | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 61, 116, 184, 12 
    CONTROL "", 1192, EDIT, ES_LEFT | ES_AUTOHSCROLL | ES_WANTRETURN | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 61, 129, 184, 12 
-   CONTROL "Caso cancele", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 3, 2, 57, 169 , WS_EX_RIGHT
+   CONTROL "Quando cancelar", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 3, 2, 57, 169 , WS_EX_RIGHT
    CONTROL "Escolha 1", 1172, BUTTON, BS_AUTORADIOBUTTON | BS_LEFTTEXT | BS_PUSHLIKE | WS_CHILD | WS_VISIBLE, 21, 12, 37, 12 
    CONTROL "Escolha 2", 1173, BUTTON, BS_AUTORADIOBUTTON | BS_LEFTTEXT | BS_PUSHLIKE | WS_CHILD | WS_VISIBLE, 21, 25, 37, 12 
    CONTROL "Escolha 3", 1174, BUTTON, BS_AUTORADIOBUTTON | BS_LEFTTEXT | BS_PUSHLIKE | WS_CHILD | WS_VISIBLE, 21, 38, 37, 12 
@@ -1261,7 +1261,7 @@ FONT 9, "MS Shell Dlg"
    CONTROL "Inserir\r\n(+Shift)", 1068, BUTTON, BS_DEFPUSHBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 190, 142, 40, 31 
    CONTROL "Limpar", 1069, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 234, 142, 25, 30 
    CONTROL "", 1165, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 9, 23, 8, 11 
-   CONTROL "Crie um If Else", 1172, BUTTON, BS_AUTOCHECKBOX | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 6, 147, 67, 21 
+   CONTROL "Crie um Else", 1172, BUTTON, BS_AUTOCHECKBOX | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 6, 147, 67, 21 
    CONTROL "é", -1, STATIC, SS_LEFT | WS_CHILD | WS_GROUP, 98, 24, 8, 9 
    CONTROL "", 1182, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 9, 55, 8, 11 
    CONTROL "é", -1, STATIC, SS_LEFT | WS_CHILD | WS_GROUP, 98, 55, 8, 9 
@@ -1530,7 +1530,7 @@ FONT 9, "MS Shell Dlg"
    CONTROL "Não mude o \"Slot\", OK em alterar o \"Nome\" (Exibido na Seleção de Mapa).", 1978, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 152, 70, 78, 36 , WS_EX_STATICEDGE
    CONTROL "Os campos com * são salvos no SystemDB.\r\nOutros campos são salvos no Arquivos de Mapa (.mps).", 1979, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 241, 18, 211, 20 , WS_EX_STATICEDGE
    CONTROL "Um novo Mapa será criado com as opções acimas.", 1980, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 142, 233, 164, 15 , WS_EX_STATICEDGE
-   CONTROL "※ファイル名は「半角英数字・半角記号」のみにするのが安全です！", 1981, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 15, 40, 206, 11 , WS_EX_STATICEDGE
+   CONTROL "*Por segurança, o nome do arquivo não deve contém caracteres diacríticos (Á, À, Â e Ã).", 1981, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 15, 40, 206, 11 , WS_EX_STATICEDGE
 }
 
 153 DIALOGEX 0, 200, 1145, 830
@@ -1673,7 +1673,7 @@ CAPTION "Salvar / Carregar"
 LANGUAGE LANG_JAPANESE, 0x1
 FONT 9, "MS Shell Dlg"
 {
-   CONTROL "", 1060, EDIT, ES_LEFT | ES_AUTOHSCROLL | ES_NUMBER | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 87, 21, 51, 12 
+   CONTROL "", 1060, EDIT, ES_LEFT | ES_AUTOHSCROLL | ES_NUMBER | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 87, 20, 51, 12 
    CONTROL "", 1015, "msctls_updown32", UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | WS_CHILD | WS_VISIBLE, 103, 19, 9, 11 
    CONTROL "Salvar", 1315, BUTTON, BS_AUTORADIOBUTTON | BS_PUSHLIKE | WS_CHILD | WS_GROUP, 227, 55, 26, 13 
    CONTROL "Carregar", 1316, BUTTON, BS_AUTORADIOBUTTON | BS_PUSHLIKE | WS_CHILD, 227, 47, 26, 13 
@@ -1683,9 +1683,9 @@ FONT 9, "MS Shell Dlg"
    CONTROL "Escrever para o Dados de Save nº", 1277, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE, 7, 90, 119, 10 
    CONTROL "", 1279, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 12, 70, 79, 100 
    CONTROL "Atualizar", 1069, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_TABSTOP, 186, 0, 49, 8 
-   CONTROL "Alvo do Dados de Save", 14011, STATIC, SS_RIGHT | WS_CHILD | WS_VISIBLE | WS_GROUP, 7, 24, 76, 9 
+   CONTROL "Alvo do Dados de Save", 14011, STATIC, SS_RIGHT | WS_CHILD | WS_VISIBLE | WS_GROUP, 7, 23, 76, 9 
    CONTROL "Ler/Escrever Dados de Save específico.", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 4, 45, 246, 83 
-   CONTROL "", -1, STATIC, SS_LEFT | WS_CHILD | WS_GROUP, 130, 23, 5, 9 
+   CONTROL "", -1, STATIC, SS_LEFT | WS_CHILD | WS_GROUP, 130, 22, 5, 9 
    CONTROL "", 1061, EDIT, ES_LEFT | ES_AUTOHSCROLL | ES_NUMBER | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 123, 71, 41, 12 
    CONTROL "", 1016, "msctls_updown32", UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | WS_CHILD | WS_VISIBLE, 134, 62, 9, 11 
    CONTROL "= Dados", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 93, 73, 29, 9 
@@ -1702,15 +1702,15 @@ FONT 9, "MS Shell Dlg"
    CONTROL "", 1064, EDIT, ES_LEFT | ES_AUTOHSCROLL | ES_NUMBER | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 100, 102, 47, 12 
    CONTROL "", 1019, "msctls_updown32", UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | WS_CHILD | WS_VISIBLE, 116, 92, 9, 11 
    CONTROL "Nome da variável é mostrado aqui", 1254, STATIC, SS_LEFT | SS_NOPREFIX | WS_CHILD | WS_VISIBLE | WS_GROUP, 5, 130, 159, 24 , WS_EX_STATICEDGE
-   CONTROL "Os dados do Save 0 são temporário, portanto não use.", 14012, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 158, 20, 102, 25 
+   CONTROL "Os dados do Save 0 são temporário, portanto não use.", 14012, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 147, 20, 107, 25 
    CONTROL "Carregar var. [X]", 1290, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 100, 116, 60, 10 
    CONTROL "", 1065, EDIT, ES_LEFT | ES_AUTOHSCROLL | ES_NUMBER | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 163, 102, 53, 13 
    CONTROL "", 1020, "msctls_updown32", UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_ARROWKEYS | UDS_NOTHOUSANDS | WS_CHILD | WS_VISIBLE, 204, 111, 9, 11 
    CONTROL "Inserir", 1068, BUTTON, BS_DEFPUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 173, 130, 49, 26 
    CONTROL "Valor manual", 1295, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 163, 91, 62, 10 
    CONTROL "[!]", 1903, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 133, 44, 13, 12 
-   CONTROL "", 2024, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 68, 6, 116, 100 
-   CONTROL "イベント実行位置も保存する", 14010, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_TABSTOP, 54, 34, 92, 9 
+   CONTROL "", 2024, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 64, 6, 178, 100 
+   CONTROL "Salvar Ponto de Execução de Evento.", 14010, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_TABSTOP, 72, 34, 150, 9 
 }
 
 156 DIALOGEX 0, 0, 211, 144
@@ -1997,7 +1997,7 @@ FONT 9, "MS Shell Dlg"
    CONTROL "Mudanças causados pelo efeitos não são contados.", -1, STATIC, SS_LEFT | WS_CHILD | WS_GROUP, 123, 166, 165, 9 
    CONTROL "", 1355, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 47, 112, 235, 92 
    CONTROL "Inserir", 1068, BUTTON, BS_DEFPUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 212, 132, 44, 22 
-   CONTROL "「エフェクト」補正なしの値を得る", 1924, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 112, 98, 115, 10 
+   CONTROL "Ignorar Ajuste de Efeito.", 1924, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 112, 98, 115, 10 
 }
 
 164 DIALOGEX 0, 0, 681, 335
@@ -2036,12 +2036,12 @@ FONT 9, "MS Shell Dlg"
    CONTROL "Movimento por Tile", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 10, 242, 203, 37 
    CONTROL "0.5 Tile", 1370, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE | WS_GROUP | WS_TABSTOP, 17, 253, 35, 10 
    CONTROL "1 Tile inteiro (Hitbox 1x1)", 1371, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 17, 264, 95, 10 
-   CONTROL "Padrão de animação", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 115, 153, 100, 49 
-   CONTROL "3-padrão", 1372, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE | WS_GROUP | WS_TABSTOP, 121, 164, 45, 10 
-   CONTROL "5-padrão", 1373, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 168, 164, 41, 10 
+   CONTROL "Padrão de Animação", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 115, 153, 100, 49 
+   CONTROL "3 padrões", 1372, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE | WS_GROUP | WS_TABSTOP, 121, 164, 45, 10 
+   CONTROL "5 padrões", 1373, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 168, 164, 41, 10 
    CONTROL "Vai e volta", 1379, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE | WS_GROUP | WS_TABSTOP, 126, 187, 44, 10 
    CONTROL "Loop", 1380, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 175, 187, 30, 10 
-   CONTROL "7-padrão", 1374, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_TABSTOP, 603, 284, 43, 10 
+   CONTROL "7 padrões", 1374, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_TABSTOP, 603, 284, 43, 10 
    CONTROL "Fontes usada (Vazios = [Meiryo UI])", 1894, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 345, 3, 152, 185 
    CONTROL "", 1061, EDIT, ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 401, 15, 92, 13 
    CONTROL "Espaçamento horizontal (px)", -1, STATIC, SS_RIGHT | WS_CHILD | WS_VISIBLE | WS_GROUP, 351, 130, 90, 9 
@@ -2075,14 +2075,14 @@ FONT 9, "MS Shell Dlg"
    CONTROL "Líder/Seguidores", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 240, 175, 49, 9 
    CONTROL "", 1485, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 245, 185, 43, 103 
    CONTROL "", 1486, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 291, 185, 42, 103 
-   CONTROL "※基本ｼｽﾃﾑ使用時はこの設定は無視されます。\r\n 　可変DBﾀｲﾌﾟ6でﾊﾟｰﾃｨｰ設定、ﾀｲﾌﾟ0で画像設定してください", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 11, 308, 197, 19 , WS_EX_STATICEDGE
+   CONTROL "O Sprite não vai alterar se utiliza o Sistema Base. Crie aliados no VarDB 6.", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 14, 308, 179, 19 , WS_EX_STATICEDGE
    CONTROL "Método de escala de Imagem", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 242, 33, 97, 49 
    CONTROL "Comportamento de Janela Inativa", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 231, 88, 110, 52 
    CONTROL "Distinto e duro [Padrão]", 1614, BUTTON, BS_AUTORADIOBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_GROUP, 249, 44, 84, 17 
    CONTROL "Suave e difuso\r\n[Ative Modo 3D]", 1615, BUTTON, BS_AUTORADIOBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE, 249, 63, 84, 17 
    CONTROL "Ainda processa", 1616, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE | WS_GROUP, 240, 98, 89, 10 
-   CONTROL "Pausar processamento", 1617, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE, 240, 107, 89, 10 
-   CONTROL "Pausando o processamento, você consegue editar enquanto testa.", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 237, 118, 96, 19 , WS_EX_STATICEDGE
+   CONTROL "Pausar processo", 1617, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE, 240, 107, 89, 10 
+   CONTROL "Pausando, você consegue editar enquanto testa.", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 237, 118, 96, 19 , WS_EX_STATICEDGE
    CONTROL "Auto-", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 223, 187, 21, 9 
    CONTROL "", 1650, EDIT, ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 251, 201, 31, 12 
    CONTROL "", 1018, "msctls_updown32", UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | WS_CHILD | WS_VISIBLE, 259, 200, 11, 14 
@@ -2121,7 +2121,7 @@ FONT 9, "MS Shell Dlg"
    CONTROL "", 1664, EDIT, ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 295, 279, 31, 12 
    CONTROL "", 1031, "msctls_updown32", UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_NOTHOUSANDS | WS_CHILD | WS_VISIBLE, 307, 276, 11, 14 
    CONTROL "Principal", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 9, 14, 27, 9 
-   CONTROL "Sufixo", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 151, 15, 17, 9 
+   CONTROL "Sufixo", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 145, 15, 23, 9 
    CONTROL "", 1713, EDIT, ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 171, 13, 57, 13 
    CONTROL "Ajustar a versão do Game.exe", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 499, 7, 181, 176 
    CONTROL "", 1746, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 508, 18, 162, 75 
@@ -2276,7 +2276,7 @@ FONT 9, "MS Shell Dlg"
    CONTROL "Colar", 1073, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 212, 248, 50, 14 
    CONTROL "Recolocar", 1074, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 187, 201, 45, 14 
    CONTROL "Clique Duplo para carregar o valor.", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 11, 267, 110, 9 
-   CONTROL "「タイプ名」で指定 (-)", 1256, STATIC, SS_LEFT | WS_CHILD | WS_GROUP, 226, 89, 78, 14 
+   CONTROL "Definir por Nome (-)", 1256, STATIC, SS_LEFT | WS_CHILD | WS_GROUP, 226, 89, 78, 14 
 }
 
 170 DIALOGEX 0, 0, 473, 392
@@ -2317,9 +2317,9 @@ FONT 9, "MS Shell Dlg"
    CONTROL "", 1891, EDIT, ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 247, 14, 161, 14 
    CONTROL "Definir ícone", 1413, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 411, 14, 44, 14 , WS_EX_STATICEDGE
    CONTROL "Um ícone transparente de 32x32 [.icon] é recomendado\r\nMudando o ícone irá apagar as informações de copyright, reduzindo ainda mais os traços de software privado\r\nÍcone do EXE aparece como velho, então reinicie o PC se necessário.", 1893, STATIC, SS_LEFT | SS_SUNKEN | WS_CHILD | WS_VISIBLE | WS_GROUP, 241, 30, 216, 37 
-   CONTROL " 動作バージョンを【最新】から【<VER>】に固定化する(推奨) \r\n 将来的にも安定動作します。※「ゲーム基本設定」で後からVer変更可", 1902, BUTTON, BS_AUTOCHECKBOX | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 226, 308, 244, 28 , WS_EX_STATICEDGE
-   CONTROL " 【ブラウザウディタ】での動作を許可する（Data.wolfのみ推奨）\r\n → 【BrowserWoditor.dat】をBasicDataフォルダ内に設置します", 1903, BUTTON, BS_AUTOCHECKBOX | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 226, 341, 216, 20 , WS_EX_STATICEDGE
-   CONTROL "ブディタ\r\nURL開く", 2023, BUTTON, BS_PUSHBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 443, 340, 27, 23 
+   CONTROL "Define a versão de operação na mais recente.(Recomendado) \r\nOperar estabilidade também no futuro. Mude a versão na Configuração Básica de Jogo.", 1902, BUTTON, BS_AUTOCHECKBOX | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 226, 308, 244, 28 , WS_EX_STATICEDGE
+   CONTROL "Permitir execução no Browser Woditor (Data.wolf)\r\n → Adiciona o arquivo BrowserWoditor.dat na pasta BasicData.", 1903, BUTTON, BS_AUTOCHECKBOX | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 226, 341, 216, 20 , WS_EX_STATICEDGE
+   CONTROL "Visitar\r\nPágina", 2023, BUTTON, BS_PUSHBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 443, 340, 27, 23 
 }
 
 171 DIALOGEX 0, 0, 249, 90
@@ -2454,7 +2454,7 @@ FONT 9, "MS Shell Dlg"
 
 176 DIALOGEX 0, 0, 305, 361
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "Define Argumentos"
+CAPTION "Definir Argumentos"
 LANGUAGE LANG_JAPANESE, 0x1
 FONT 9, "MS Shell Dlg"
 {
@@ -2734,7 +2734,7 @@ FONT 9, "MS Shell Dlg"
 
 187 DIALOGEX 0, 0, 174, 241
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "Comandos de procura"
+CAPTION "Procurar por..."
 LANGUAGE LANG_JAPANESE, 0x1
 FONT 9, "MS Shell Dlg"
 {
@@ -2746,7 +2746,7 @@ FONT 9, "MS Shell Dlg"
    CONTROL "", 1605, EDIT, ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 41, 22, 61, 13 
    CONTROL "", 1606, "msctls_updown32", UDS_SETBUDDYINT | UDS_ALIGNRIGHT | UDS_ARROWKEYS | UDS_NOTHOUSANDS | WS_CHILD | WS_VISIBLE, 84, 22, 10, 14 
    CONTROL "Procurar [+Shift: por trás]", 1603, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 4, 37, 91, 17 
-   CONTROL "[検索] 結果を全件表示 (別ｳｨﾝﾄﾞｳ)", 2021, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 7, 75, 147, 12 , WS_EX_STATICEDGE
+   CONTROL "Mostrar todos resultados (Abre outra Janela)", 2021, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 7, 75, 147, 12 , WS_EX_STATICEDGE
    CONTROL "Substituir [Próximo]", 1608, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 97, 37, 75, 17 
    CONTROL "Procurar comandos\r\n (Leva mais Tempo / Não pode ser substituído)", 1283, BUTTON, BS_AUTORADIOBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_GROUP, 6, 100, 163, 20 
    CONTROL "Procurar (String)", 1284, BUTTON, BS_AUTORADIOBUTTON | WS_CHILD | WS_VISIBLE, 6, 120, 163, 12 
@@ -3290,13 +3290,13 @@ LANGUAGE LANG_JAPANESE, 0x1
 FONT 9, "MS Shell Dlg"
 {
    CONTROL 1674, -1, STATIC, SS_BITMAP | WS_CHILD | WS_VISIBLE, 19, 36, 37, 37 
-   CONTROL "(Sistema Base de RPG)\n\n - Eventos Comuns, User DB e Variable DB para o Sistema Base\n - contém o \"Mapa de título\" e \"Mapa inicial\"\n - Sistema de imagem e som pré-configurado (SystemFile)\n - 4 configurações de \"Tileset\" pré-configuradas\n - Imagens de personagens, monstros e materiais de música de fundo.\r\n Ao testar o jogo você pode: Testar o título de menu, andar ao redor da ilha depois do título, abrir o menu com a tecla Cancel.", -1, STATIC, SS_LEFT | SS_SUNKEN | WS_CHILD | WS_VISIBLE | WS_GROUP, 77, 25, 220, 93 
+   CONTROL "(Sistema Base de RPG)\n\n - Eventos Comuns, User DB e Variable DB para o Sistema Base\n - contém o \"Mapa de título\" e \"Mapa inicial\"\n - Sistema de imagem e som pré-configurado (SystemFile)\n - 4 configurações de \"Tileset\" pré-configuradas\n - Imagens de personagens, monstros e materiais de música de fundo.\r\n Ao testar o jogo você pode: Testar o título de menu, andar ao redor da ilha depois do título, abrir o menu com a tecla Cancel.\nRecomendável para um jogo de RPG e pelo sistema já feito.", -1, STATIC, SS_LEFT | SS_SUNKEN | WS_CHILD | WS_VISIBLE | WS_GROUP, 77, 25, 220, 93 
    CONTROL "Cancelar", 2, BUTTON, BS_DEFPUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_GROUP | WS_TABSTOP, 249, 209, 50, 17 
    CONTROL "Criação de dados vazios com Sistema Básico de RPG.", 1898, BUTTON, BS_PUSHBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 7, 76, 64, 36 
    CONTROL 1673, -1, STATIC, SS_BITMAP | WS_CHILD | WS_VISIBLE, 20, 130, 37, 37 
-   CONTROL "(Completamente dados vazios)\n\n - Apenas um mapa inicial.\n - Sem assets e sem dados\n - Apenas as pastas BasicData e MapData.\nAo testar o jogo apenas uma tela preta é exibida", -1, STATIC, SS_LEFT | SS_SUNKEN | WS_CHILD | WS_VISIBLE | WS_GROUP, 77, 132, 220, 70 
-   CONTROL "Criação de dados vazios", 1899, BUTTON, BS_PUSHBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 8, 172, 64, 26 
-   CONTROL "Deseja criar um novo dados! O que pretende criar?", -1, STATIC, SS_CENTER | WS_CHILD | WS_VISIBLE | WS_GROUP, 13, 6, 274, 11 , WS_EX_STATICEDGE
+   CONTROL "(Dados Vazios)\n\n - Apenas um mapa inicial.\n - Sem assets e sem dados\n - Apenas as pastas BasicData e MapData.\nAo testar o jogo apenas uma tela preta é exibida.\nRecomendável para um projeto vazio.", -1, STATIC, SS_LEFT | SS_SUNKEN | WS_CHILD | WS_VISIBLE | WS_GROUP, 77, 132, 220, 70 
+   CONTROL "Criação de Dados Vazios", 1899, BUTTON, BS_PUSHBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 8, 172, 64, 26 
+   CONTROL "Deseja criar um novo dados? O que pretende criar?", -1, STATIC, SS_CENTER | WS_CHILD | WS_VISIBLE | WS_GROUP, 13, 6, 274, 11 , WS_EX_STATICEDGE
 }
 
 229 DIALOGEX 0, 0, 256, 219
@@ -3372,7 +3372,7 @@ FONT 9, "MS Shell Dlg"
    CONTROL "UDB", 1745, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 86, 198, 21, 12 
    CONTROL "CDB", 1746, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 107, 198, 21, 12 
    CONTROL "Marcado", 1973, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 1, 200, 27, 9 
-   CONTROL "Pode definir a posição atual como marcado.\r\nClique Duplo num item marcado ou F12 para pular na posição.\r\nCtrl+[Espaço ou Clique Duplo]: ↓Copie\r\n Ctrl+↑↓: Escolha, F5: Inserir data, Del: Deletar,\r\nCtrl+Setas:Mova item/Mudar Endentação.", 1974, STATIC, SS_LEFT | SS_SUNKEN | WS_CHILD | WS_VISIBLE | WS_GROUP, 0, 212, 147, 62 
+   CONTROL "Pode definir a posição atual como marcado.\r\nClique Duplo num item marcado ou F12 para pular na posição.\r\nCtrl+[Espaço ou Clique Duplo]: Copiar\r\n Ctrl+↑↓: Escolher, F5: Inserir data, Del: Deletar,\r\nCtrl+Setas:Mova item/Mudar Endentação.", 1974, STATIC, SS_LEFT | SS_SUNKEN | WS_CHILD | WS_VISIBLE | WS_GROUP, 0, 212, 147, 62 
    CONTROL "Este é embaixo", 1975, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_TABSTOP, 100, 258, 36, 9 
    CONTROL "Sobrescrever (+Shift)", 1969, BUTTON, BS_PUSHBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 99, 178, 38, 20 
    CONTROL "↓Copiar", 1917, BUTTON, BS_PUSHBUTTON | BS_MULTILINE | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 80, 117, 28, 17 
@@ -3383,88 +3383,88 @@ FONT 9, "MS Shell Dlg"
 
 1678 DIALOGEX 0, 0, 269, 136
 STYLE DS_SHELLFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
-CAPTION "スタートガイド"
+CAPTION "Guia Inicial"
 LANGUAGE LANG_JAPANESE, 0x1
 FONT 9, "MS Shell Dlg"
 {
    CONTROL 1688, -1, STATIC, SS_ICON | WS_CHILD | WS_VISIBLE, 92, 5, 18, 18 
    CONTROL "", 1981, LISTBOX, LBS_NOTIFY | LBS_NOINTEGRALHEIGHT | LBS_DISABLENOSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_VSCROLL | WS_TABSTOP, 7, 15, 79, 100 
-   CONTROL "TITLE", 1979, STATIC, SS_CENTER | WS_CHILD | WS_VISIBLE | WS_GROUP, 115, 8, 143, 12 , WS_EX_STATICEDGE
-   CONTROL "TIPS", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 8, 5, 16, 8 
-   CONTROL "↑ 前へ", 1982, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 7, 117, 37, 17 
-   CONTROL "次へ ↓", 1983, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 46, 117, 37, 17 
+   CONTROL "Título", 1979, STATIC, SS_CENTER | WS_CHILD | WS_VISIBLE | WS_GROUP, 115, 8, 143, 12 , WS_EX_STATICEDGE
+   CONTROL "Dicas", -1, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 8, 5, 16, 8 
+   CONTROL "↑ Anterior", 1982, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 7, 117, 37, 17 
+   CONTROL "Próximo ↓", 1983, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 46, 117, 37, 17 
    CONTROL "", 1984, EDIT, ES_LEFT | ES_MULTILINE | ES_READONLY | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_VSCROLL | WS_TABSTOP, 89, 24, 175, 110 , WS_EX_CLIENTEDGE
 }
 
 1692 DIALOGEX 0, 0, 620, 394
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "テキスト比較"
+CAPTION "Comparação de Texto"
 LANGUAGE LANG_JAPANESE, 0x1
 FONT 9, "MS Shell Dlg"
 {
-   CONTROL "MCPクライアントから変更要求が届きました。\r\n適用前の内容は MCP_Backup フォルダ内に保存されます。", 1985, STATIC, SS_CENTER | SS_NOPREFIX | WS_CHILD | WS_VISIBLE | WS_GROUP, 36, 7, 209, 57 , WS_EX_STATICEDGE
-   CONTROL "自動取り込み", 1993, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 416, 13, 48, 8 
+   CONTROL "Solicitação de alteração recebido pelo cliente MCP.\r\nOs conteúdos atuais serão salvos na pasta MCP_Backup, antes da alteração.", 1985, STATIC, SS_CENTER | SS_NOPREFIX | WS_CHILD | WS_VISIBLE | WS_GROUP, 36, 7, 209, 57 , WS_EX_STATICEDGE
+   CONTROL "Importar Auto.", 1993, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 416, 13, 48, 8 
    CONTROL "", 1994, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 468, 11, 48, 75 
-   CONTROL "残り5秒", 1995, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 523, 13, 30, 8 
-   CONTROL "自動取り込み後に保存", 2005, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 439, 27, 100, 10 
-   CONTROL "現在の内容", 1986, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 10, 90, 296, 10 
-   CONTROL "取り込み後の内容", 1987, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 314, 90, 81, 10 
+   CONTROL "Resta 5s", 1995, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 523, 13, 30, 8 
+   CONTROL "Salvar depois de importar", 2005, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 439, 27, 100, 10 
+   CONTROL "Contéudos Atual", 1986, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 10, 90, 296, 10 
+   CONTROL "Contéudos depois de importar", 1987, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 314, 90, 81, 10 
    CONTROL "", 2008, "SysTabControl32", TCS_TABS | WS_CHILD | WS_TABSTOP, 10, 75, 600, 14 
    CONTROL "", 2009, STATIC, SS_BLACKRECT | SS_NOTIFY | WS_CHILD | WS_BORDER | WS_VSCROLL | WS_HSCROLL | WS_TABSTOP, 10, 101, 296, 287 
    CONTROL "", 2010, STATIC, SS_BLACKRECT | SS_NOTIFY | WS_CHILD | WS_BORDER | WS_VSCROLL | WS_HSCROLL | WS_TABSTOP, 314, 101, 296, 287 
    CONTROL "", 1989, LISTBOX, LBS_NOTIFY | LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | LBS_NODATA | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_VSCROLL | WS_HSCROLL | WS_TABSTOP, 10, 101, 296, 287 
    CONTROL "", 1990, LISTBOX, LBS_NOTIFY | LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | LBS_NODATA | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_VSCROLL | WS_HSCROLL | WS_TABSTOP, 314, 101, 296, 287 
-   CONTROL "変更: 追加0行 / 削除0行 / 修正0行", 1988, STATIC, SS_CENTER | WS_CHILD | WS_VISIBLE | WS_GROUP, 250, 16, 143, 12 , WS_EX_STATICEDGE
-   CONTROL "前の変更箇所へ", 1991, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 255, 32, 63, 18 
-   CONTROL "次の変更箇所へ", 1992, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 326, 32, 63, 18 
-   CONTROL "取り込む", 1, BUTTON, BS_DEFPUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 415, 52, 63, 22 
-   CONTROL "キャンセル", 2, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 490, 52, 63, 22 
+   CONTROL "Alteração: Audição 0 / Deletado 0 / Corrigido 0", 1988, STATIC, SS_CENTER | WS_CHILD | WS_VISIBLE | WS_GROUP, 250, 16, 143, 12 , WS_EX_STATICEDGE
+   CONTROL "Ultima alteração", 1991, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 255, 32, 63, 18 
+   CONTROL "Prómixa alteração", 1992, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 326, 32, 63, 18 
+   CONTROL "Importar", 1, BUTTON, BS_DEFPUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 415, 52, 63, 22 
+   CONTROL "Cancelar", 2, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 490, 52, 63, 22 
    CONTROL "", 2011, BUTTON, BS_GROUPBOX | WS_CHILD, 410, 3, 150, 40 
    CONTROL 1696, 2012, STATIC, SS_BITMAP | WS_CHILD, 3, 17, 32, 37 , WS_EX_STATICEDGE
 }
 
 1693 DIALOGEX 0, 0, 298, 157
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "MCPサーバー切替画面"
+CAPTION "Servidor MCP"
 LANGUAGE LANG_JAPANESE, 0x1
 FONT 9, "MS Shell Dlg"
 {
    CONTROL "", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 10, 40, 277, 49 
-   CONTROL "　【Ver4にむけて開発中】以下のURLをAIエージェントのMCPサーバーとして指定すると、AIエージェントでこの作品内のデータ閲覧や修正処理を行えます。[マップ作成]、[マップイベントやコモンイベントの作成]、[データベース編集]などをさせることも可能です。", 1996, STATIC, SS_LEFT | SS_NOPREFIX | WS_CHILD | WS_VISIBLE | WS_GROUP, 9, 9, 276, 28 , WS_EX_STATICEDGE
-   CONTROL "状態: 停止中", 1997, STATIC, SS_CENTER | WS_CHILD | WS_VISIBLE | WS_GROUP, 104, 52, 77, 10 , WS_EX_STATICEDGE
-   CONTROL "MCPサーバー URL", 1998, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 19, 54, 73, 10 
+   CONTROL "[Função em desenvolvimento para a versão 4 ]Especifique o modelo AI no URL a seguir. O AI pode inspecionar e modificar dados do jogo, fazer alteração de Database, criar Eventos Comuns, Evento de Mapa e Mapa.", 1996, STATIC, SS_LEFT | SS_NOPREFIX | WS_CHILD | WS_VISIBLE | WS_GROUP, 9, 9, 276, 28 , WS_EX_STATICEDGE
+   CONTROL "Status: Em interrupção", 1997, STATIC, SS_CENTER | WS_CHILD | WS_VISIBLE | WS_GROUP, 104, 52, 77, 10 , WS_EX_STATICEDGE
+   CONTROL "URL do Servidor MCP", 1998, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 19, 54, 73, 10 
    CONTROL "", 1999, EDIT, ES_LEFT | ES_AUTOHSCROLL | ES_READONLY | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 23, 66, 196, 14 
-   CONTROL "URLコピー", 2000, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 223, 66, 53, 16 
-   CONTROL "AIによる書き込みを許可する [書込時確認画面あり / 自己責任で！]", 2007, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 13, 95, 239, 10 , WS_EX_STATICEDGE
+   CONTROL "Copiar URL", 2000, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 223, 66, 53, 16 
+   CONTROL "Permissão de escrever (AI) [Revisa antes de escrever / Use com cautela!]", 2007, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 13, 95, 209, 10 , WS_EX_STATICEDGE
    CONTROL "", -1, BUTTON, BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 11, 89, 248, 38 , WS_EX_TRANSPARENT
-   CONTROL "自動取り込み", 2003, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 32, 112, 48, 10 
+   CONTROL "Importar Auto.", 2003, STATIC, SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 32, 112, 48, 10 
    CONTROL "", 2004, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 82, 110, 64, 75 
-   CONTROL "自動取り込み後に保存", 2006, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 161, 111, 95, 10 
-   CONTROL "実行開始", 2001, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 160, 132, 64, 18 
-   CONTROL "停止", 2002, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 234, 132, 54, 18 
-   CONTROL " ウディタ用データ仕様書提供 : K-Shin07  様  2026/XX/XX", 2005, STATIC, SS_CENTER | SS_NOPREFIX | WS_CHILD | WS_VISIBLE | WS_GROUP, 3, 136, 123, 18 , WS_EX_STATICEDGE
+   CONTROL "Salvar depois de importar auto.", 2006, BUTTON, BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 161, 111, 95, 10 
+   CONTROL "Iniciar", 2001, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 160, 132, 64, 18 
+   CONTROL "Cessar", 2002, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 234, 132, 54, 18 
+   CONTROL "Autoria: K-Shin07 2026/XX/XX", 2005, STATIC, SS_CENTER | SS_NOPREFIX | WS_CHILD | WS_VISIBLE | WS_GROUP, 3, 136, 103, 18 , WS_EX_STATICEDGE
 }
 
 1697 DIALOGEX 0, 0, 420, 232
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "MCP変更履歴/復元"
+CAPTION "MCP Histórico/Restauração "
 LANGUAGE LANG_JAPANESE, 0x1
 FONT 9, "MS Shell Dlg"
 {
    CONTROL "", 2013, COMBOBOX, CBS_DROPDOWNLIST | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 7, 7, 80, 90 
    CONTROL "", 2014, EDIT, ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 92, 7, 240, 13 
-   CONTROL "0件", 2020, STATIC, SS_RIGHT | WS_CHILD | WS_VISIBLE | WS_GROUP, 338, 9, 75, 10 
+   CONTROL "0 Entradas", 2020, STATIC, SS_RIGHT | WS_CHILD | WS_VISIBLE | WS_GROUP, 338, 9, 75, 10 
    CONTROL "", 2015, "SysListView32", LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 7, 24, 406, 158 
-   CONTROL "履歴を選んで「対象の内容をこの時点に戻す」を押すと、その変更を適用する前の内容に戻せます。", 2016, STATIC, SS_LEFT | SS_NOPREFIX | WS_CHILD | WS_VISIBLE | WS_GROUP, 7, 186, 406, 18 
-   CONTROL "差分を見る", 2017, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 7, 207, 66, 18 
-   CONTROL "対象の内容をこの時点に戻す", 2018, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 79, 207, 128, 18 
-   CONTROL "Backupフォルダを開く", 2019, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 213, 207, 96, 18 
-   CONTROL "閉じる", 2, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 363, 207, 50, 18 
+   CONTROL "Escolha no histórico, o ponto para restaurar os conteúdos antes da alteração.", 2016, STATIC, SS_LEFT | SS_NOPREFIX | WS_CHILD | WS_VISIBLE | WS_GROUP, 7, 186, 406, 18 
+   CONTROL "Ver diferença", 2017, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 7, 207, 66, 18 
+   CONTROL "Restaurar neste ponto", 2018, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 79, 207, 128, 18 
+   CONTROL "Abrir Backup", 2019, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 213, 207, 96, 18 
+   CONTROL "Fechar", 2, BUTTON, BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 363, 207, 50, 18 
 }
 
 1698 DIALOGEX 0, 0, 515, 299
 STYLE DS_SHELLFONT | WS_MAXIMIZEBOX | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
-CAPTION "検索結果一覧　※ダブルクリックでその行へジャンプ"
+CAPTION "Resumo de procura (Clique duplo: Pule na linha)"
 LANGUAGE LANG_JAPANESE, 0x1
 FONT 9, "MS Shell Dlg"
 {
@@ -3726,9 +3726,9 @@ LANGUAGE LANG_JAPANESE, 0x1
 {
   10048, 	"●Etiqueta"
   10049, 	"-◇Condição: "
-  10050, 	"-◇Caso"
-  10051, 	"-◇If lese"
-  10052, 	"◇Caso: Cancelar"
+  10050, 	"-◇Case"
+  10051, 	"-◇Else"
+  10052, 	"◇Escolha: Cancelar"
   10053, 	"◇Fim do Loop"
   10054, 	"◇Fim"
   10055, 	"■Checkpoint■"
@@ -3794,7 +3794,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   10100, 	"Editor de Eventos Comuns - Copiado (Eventos Comuns %d Linha %d)%s"
   10101, 	"Editor de Eventos Comuns - Copiados (Eventos Comuns %d Linhas %d-%d)%s"
   10102, 	" [Rota de movimento] \nRotas não podem ser copiados na área de transferências"
-  10103, 	"Reconhecido como código de evento,\r\nmas as indentações não combinam\r\n\nColagem foi cancelada por risco de corrupção."
+  10103, 	"Reconhecido como código de evento,\r\nmas as indentações não combinam.\r\n\nAção foi cancelada por risco de corrupção."
   10104, 	"Não reconhecido como código de evento\r\n\r\nO texto copiado deve terminar com a linha WoditorEvCOMMAND_END."
   10105, 	"Não reconhecido como código de evento\r\n\r\nO texto copiado deve começar com a linha WoditorEvCOMMAND_START."
   10106, 	"Arquivo\r\n  \"%s\"\r\nnão é um arquivo de Eventos Comuns.\r\n\r\n Arraste e solte apenas arquivos em formatos .common."
@@ -3802,7 +3802,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   10108, 	"Erro de Carregamento"
   10109, 	"Estes é um simples arquivo de Eventos Comuns.\r\nVocê tem certeza em substituir o Evento Comum %d?"
   10110, 	"Carregar um"
-  10111, 	"Este arquivo é múltiplos Eventos Comuns.\r\nVocê tem certeza em substituir os Evento Comum %d até %d?"
+  10111, 	"Este arquivo é múltiplos Eventos Comuns.\r\nVocê tem certeza em substituir os Evento Comuns %d até %d?"
 }
 
 STRINGTABLE
@@ -3980,10 +3980,10 @@ LANGUAGE LANG_JAPANESE, 0x1
   10241, 	"Não pode colar mais páginas"
   10242, 	"%s Coordenadas(%d,%d) Precisão(%d,%d) [ seleção de Evento:%d - %s ]"
   10243, 	" [Rota de movimento] Rota de movimento não podem ser copiados na área de transferência"
-  10244, 	"Reconhecido como código de evento,\r\nmas as indentações não combinam corretamente.\r\n\r\nColar cancelado para desvia de possíveis corrupção de evento"
+  10244, 	"Reconhecido como código de evento,\r\nmas as indentações não combinam corretamente.\r\n\r\nAção cancelado para desviar de possíveis corrupção de evento"
   10245, 	"Reconhecido como código de evento,\r\nmas ponto de fim não foi reconhecido\r\n\r\nO texto copiado devem terminar com a linha WoditorEvCOMMAND_END."
   10246, 	"Não reconhecido como código de evento.\n\nO texto copiado deve começar com a linha WoditorEvCOMMAND_START."
-  10247, 	"Falhar em colar em X:%d  Y:%d,\r\na colagem foi cancelado.\r\n\r\nTente colar na Janela do Mapa"
+  10247, 	"Falhar em colar em X:%d  Y:%d,\r\nação cancelado.\r\n\r\nTente colar na Janela de Mapa"
   10248, 	"=;+=;-=;*=;/=;%=;Limite Superior;Limite Inferior;"
   10249, 	"=;+=;"
   10250, 	"▼SysDB Tipo %d %s/Dado %d %s/Campo %d %s\r\n▽%s"
@@ -4382,11 +4382,11 @@ LANGUAGE LANG_JAPANESE, 0x1
   10548, 	"[Comum] Inserir Comando de Evento ["
   10549, 	"]"
   10550, 	"Editar Comando de Evento"
-  10551, 	"Funcionalidade não disponível na versão regular."
+  10551, 	"Funcionalidade não disponível na versão grátis."
   10552, 	"Erro"
   10553, 	"Não pode criar Dados do Jogo na pasta de desenvolvimento atual"
   10554, 	"Processo foi interrompido\r\n\r\nO aviso (Houve uma operação não suportado.)\r\naparece quando você executar na próxima vez, mas você pode ignorar e continuar desenvolvendo."
-  10555, 	"Criação de Dados de Jogo completo！\r\n\r\n\r\nSe a pasta do jogo não apareça.\r\n  Tente pressionar F5 (Atualizar) no diretório, onde a pasta do jogo deveria existir."
+  10555, 	"Criação de Dados de Jogo completo！\r\n\r\n\r\nSe a pasta do jogo não aparecer.\r\n  Tente pressionar F5 (Atualizar) no diretório, onde a pasta do jogo deveria existir."
   10556, 	"Selecione a pasta para exportar os dados."
   10557, 	"Selecione a pasta de alvo"
   10558, 	"1x;1.25x;1.5x;1.75x;2.0x;●Customizar;"
@@ -4399,7 +4399,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   10560, 	"Execute a versão mais recente"
   10561, 	"Execute a versão 2.02"
   10562, 	"Limite de velo.atual [ %d ]\r\nUnidades são [0.25 px / 1 Frames]"
-  10563, 	"Conf. Básica salvos para o jogo %s ."
+  10563, 	"Conf. Básica salvos para o jogo %s."
   10564, 	"Conf. Básica salvo"
   10565, 	"Conf. Básica salvos para o jogo %s \r\nTamanho da tela foi alterado, o editor será reiniciado."
   10566, 	"Audição"
@@ -4425,10 +4425,10 @@ LANGUAGE LANG_JAPANESE, 0x1
   10581, 	"[L] Modo de licença ligado, por favor reinicie (Não implementado, será deletado depois) "
   10582, 	"[L]Licença não encontrado, função especial foram desligada\r\nPor favor reinicie (Não implementado, será deletado depois) "
   10583, 	"Esta configuração de Tileset do Mapa não existe\r\nForçando a abrir com Tileset n.º 0"
-  10584, 	"Auto-Tiles [%s] \ncontém frames animados de tamanho[%dx%d Pixels].\n\nWindows7 64bit ou outros sistemas,\nnão poderão exibir \"Auto-Tiles\" animados (Exceção no Jogo)\n\nSe eles não mostrarem no editor, faça a imagem %d pixels largo.\nEste aviso apenas mostrará uma vez ao iniciar o Editor"
+  10584, 	"Auto-Tiles [%s] \ncontém frames animados de tamanho %dx%d pixels.\n\nWindows7 64bit ou outros sistemas,\nnão poderão exibir \"Auto-Tiles\" animados (Exceção no Jogo)\n\nSe não exibirem no editor, altere o tamanho para %d pixels largo.\nEste aviso apenas mostrará uma vez ao iniciar o Editor."
   10585, 	"Aviso de \"Auto-Tiles\""
-  10586, 	"A base do Tileset [%s] está com tamanho incorreto(Atualmente com %d pixels largo).\nPor favor faça a imagem %d pixels largo\n\n [Como você quer resolver?] \r\nSim  →  Abra a Configuração Básica do jogo para mudar a resolução\r\nNão  →  Abra a Configuração de Tileset para mudar a imagem\r\nCancelar  →  Fazer nada.\r\n\r\n (Se ignorado, terá que fazer uma saída forçada depois!) "
-  10587, 	"A largura da base do Tileset [%s] não é multiplicado do %d (Atualmente %d pixels). \n\n [Como você quer resolver?] \r\nSim  →  Abra a Configuração Básica do jogo para mudar a resolução\r\nNão  →  Abra a Configuração de Tileset para mudar a imagem\r\nCancelar  →  Fazer nada.\r\n\r\n (Se ignorado, terá que fazer uma saída forçada depois!) "
+  10586, 	"A base do Tileset [%s] está com tamanho incorreto (Atualmente com %d pixels largo).\nA imagem deve ser %d pixels largo\n\n [Como você quer resolver?] \r\nSim  →  Abra a Configuração Básica do jogo para mudar a resolução\r\nNão  →  Abra a Configuração de Tileset para mudar a imagem\r\nCancelar  →  Fazer nada.\r\n\r\n (Se ignorado, terá que fazer uma saída forçada depois!) "
+  10587, 	"A largura base do Tileset [%s] não é %d (Atualmente %d pixels). \n\n [Como você quer resolver?] \r\nSim  →  Abra a Configuração Básica do jogo para mudar a resolução\r\nNão  →  Abra a Configuração de Tileset para mudar a imagem\r\nCancelar  →  Fazer nada.\r\n\r\n (Se ignorado, terá que fazer uma saída forçada depois!) "
   10588, 	"Tiles\r\n [%s] \r\nTamanho da Altura e Largura não é padrão → Largura%dx Altura%d (Padrão é %dx%d ou maior) . \n\n [Como você quer resolver?] \r\nSim  →  Abra a Configuração Básica do jogo para mudar a resolução\r\nNão  →  Abra a Configuração de Tileset para mudar a imagem\r\nCancelar  →  Fazer nada.\r\n\r\n (Se ignorado, terá que fazer uma saída forçada depois!) "
   10589, 	"Arquivo de fundo não pode ser carregado\r\n%s"
   10590, 	"Erro em carregar arquivo"
@@ -4438,7 +4438,7 @@ LANGUAGE LANG_JAPANESE, 0x1
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  10592, 	"Falha em criar diálogo de lista de referência variável\n"
+  10592, 	"Falha em criar diálogo de lista de referência de variável\n"
   10593, 	"Nome do arquivo BGM[BGM n.º:-3]"
   10594, 	"Nome do arquivo BGS[BGS n.º:-3]"
   10595, 	"Nome do arquivo BG[BG n.º:-3]"
@@ -4460,7 +4460,7 @@ STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
   10608, 	"Falha ao carregar arquivo %s \r\nCrie um Novo Mapa na Seleção de Mapa\r\nou abra uma mapa já feito."
-  10609, 	"Falha em encontrar o arquivo de imagem \r\n%s \r\npara a exibição do Evento\r\nEventos sem imagem não serão visível."
+  10609, 	"Falha em encontrar o arquivo de imagem \r\n%s \r\npara a exibição do Evento.\r\nEventos sem imagem não serão visível."
   10610, 	"Sem arquivo"
   10611, 	"Tempo gasto %d:%02d"
   10612, 	"%s Posição (%d,%d) [ Evento selecionado: %d - %s ] %s"
@@ -4469,7 +4469,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   10615, 	"%s - Evento movido %d "
   10616, 	"ZZZPosição X%d Y%d"
   10617, 	"MS PGothic"
-  10618, 	"Mapa não aberto.\r\nSelecione um Mapa na Seleção de Mapa.\r\nOu faça clique direito e selecione \"Outros opções de mapa\" depois em \"Criar Novo Mapa\""
+  10618, 	"Mapa não aberto.\r\nSelecione um Mapa na Seleção de Mapa.\r\nOu faça clique direito e selecione \"Outros opções de mapa\" → \"Criar Novo Mapa\""
   10619, 	"- WOLF RPG Editor"
   10620, 	"%s - Salvo / %s"
   10621, 	"Arquivo de Mapa (*.mps)|*.mps|All files(*.*)|*.*||"
@@ -4488,9 +4488,9 @@ LANGUAGE LANG_JAPANESE, 0x1
   10629, 	"%s - Evento %d cortado"
   10630, 	"%s - Evento %d colado no Evento %d "
   10631, 	"Mapa atual não foi salvo. \r\nSalvar as alterações antes de sair?"
-  10632, 	"Config.exe não encontrado"
+  10632, 	"Config.exe não encontrado."
   10633, 	"Aviso"
-  10634, 	"Opções de Editor alterado. \r\nReiniciando o Editor"
+  10634, 	"Opções de Editor alterado. \r\nReiniciando o Editor."
   10635, 	"Falha em criar a barra de Ferramenta.\n"
   10636, 	"Falha em criar a barra de status.\n"
   10637, 	"Falha em criar a Janela de Criar chip de mapa.\n"
@@ -4529,7 +4529,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   10660, 	"-1: Sem BG"
   10661, 	"<Coloque o nome do Mapa>"
   10662, 	"Tamanho do Mapa deve ser no mínimo. Altura: 10 e Largura: 8"
-  10663, 	"Não há nome do arquivo!"
+  10663, 	"Não há nome de arquivo!"
   10664, 	"<"
   10665, 	">"
   10666, 	"|"
@@ -4556,9 +4556,9 @@ LANGUAGE LANG_JAPANESE, 0x1
   10682, 	"[Mapa Atual] [Nenhum] "
   10683, 	"[Mapa Atual] [%d:%s] "
   10684, 	"Mapa atual foi alterado.\r\nSalvar as alterações antes de fazer novo mapa?"
-  10685, 	"Falha em copiar mapa.\r\n\r\nOs arquivos de mapas copiado não foi encontrado\r\nou tem um erro inesperado"
+  10685, 	"Falha em copiar mapa.\r\n\r\nOs arquivos de mapas copiado não foi encontrado\r\nou tem um erro inesperado."
   10686, 	"Cópia do Mapa"
-  10687, 	"O Arquivo de Mapa abaixo foi copiado com novo nome\r\nArquivo velho \"%s\" → Novo arquivo \"%s\""
+  10687, 	"O Arquivo de Mapa abaixo foi copiado com novo nome.\r\nArquivo velho \"%s\" → Novo arquivo \"%s\""
 }
 
 STRINGTABLE
@@ -4566,15 +4566,15 @@ LANGUAGE LANG_JAPANESE, 0x1
 {
   10688, 	"Deletar o Mapa [%s]?\r\nAo selecionar \"SIM\" não irá deletar o arquivo de mapa (.mps)\r\n\r\nPara deletar o arquivo (.mps) e o mapa,\r\nsegure \"Shift\" ao selecionar \"SIM\" (Não pode ser desfeito) . \r\n\r\n[%s]"
   10689, 	"Confirmar exclusão"
-  10690, 	"Os dados do Mapa foi deletado mas o arquivo de Mapa [%s] não foi,\r\nisso não existe ou houve um erro de acesso do arquivo.\r\nPor favor delete manualmente"
-  10691, 	"Arquivo de Mapa deletado"
+  10690, 	"Os dados do Mapa foi deletado mas o arquivo de Mapa [%s] não foi,\r\nisso não existe ou houve um erro de acesso do arquivo.\r\nPor favor delete manualmente."
+  10691, 	"Arquivo de Mapa deletado."
   10692, 	"O arquivo de Mapa [%s] foi deletado junto com os dados do mapa."
   10693, 	"[Mapa]"
   10694, 	"[Dados de Mapa]"
   10695, 	"Nome de arquivo do mapa não está configurado"
   10696, 	"Falha em carregar\r\nArquivo do Mapa "
   10697, 	"não existe."
-  10698, 	"Mapa atual foi alterado\r\nSalvar as alterações primeiro?"
+  10698, 	"Mapa atual foi alterado.\r\nSalvar as alterações primeiro?"
   10699, 	"Salvo"
   10700, 	"Arquivo de Mapa (*.mps)|*.mps|All files(*.*)|*.*||"
   10701, 	"Quantidades de dados"
@@ -4585,21 +4585,21 @@ LANGUAGE LANG_JAPANESE, 0x1
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  10704, 	"Escolha o destino da transferência"
+  10704, 	"Escolha o destino de transferência"
   10705, 	"[ERRO!] Mapa %d não tem o nome de arquivo configurado!"
   10706, 	"[ERRO!] Não é um arquivo de Mapa! SystemDB (Tipo 0 dados %d) Nome do arquivo→%s"
   10707, 	"A base do Tileset %s não foi encontrado. \r\nVocê pode mudar a imagem na Configurações de Tileset."
-  10708, 	"A base do Tileset%s tem tamanho incorreto.\nPor favor faça a imagem %d pixels largo\n\nVocê pode mudar a imagem na Configurações de Tileset."
+  10708, 	"A base do Tileset %s tem tamanho incorreto.\nPor favor faça a imagem ser %d pixels largo\n\nVocê pode mudar a imagem na Configurações de Tileset."
   10709, 	"Vertical do Tileset Básico [%s] não é multiplicado do %d (corretamente %d pixels).\n\nVocê pode mudar a imagem na Configurações de Tileset."
   10710, 	"Auto-Tile [%s] Largura e Altura é menor que o padrão → %dx%d pixels (Padrão é %dx%d ou mais).\r\n\nVocê pode mudar a imagem na Configurações de Tileset."
   10711, 	"Sem Dados"
   10712, 	" [Posição do Mapa]   Mapa: %d  X: %d  Y: %d"
   10713, 	" [Posição do Mapa]   Parâmetros são mostrado aqui"
-  10714, 	"Este Mapa não está registrado no SystemDB,\r\na posição salvo não pode ser usado\r\n\r\nRegistre este Mapa no SystemDB na Configurações do Mapa"
+  10714, 	"Este Mapa não está registrado no SystemDB,\r\na posição salvo não pode ser usado.\r\n\r\nRegistre este Mapa no SystemDB na Configurações do Mapa."
   10715, 	"Mapa%.2i:%s (%s)"
   10716, 	"SysDB Tipo 7-%.2i   Mapa%.2i: %s   X: %d   Y: %d"
   10717, 	"0:Mais Lento/Instantaneamente;1;2;3:Médio;4;5;6:Mais Rápido/Mais Lento;"
-  10718, 	"Evento de Destino: Self%d"
+  10718, 	"Este Evento: Self%d"
   10719, 	"Este Evento"
 }
 
@@ -4848,10 +4848,10 @@ LANGUAGE LANG_JAPANESE, 0x1
   10904, 	"<L> … Alinhamento E para o texto a seguir(Padrão)\r\n"
   10905, 	"<C> … Alinhamento C para o texto a seguir\r\n"
   10906, 	"<R> … Alinhamento D para o texto a seguir\r\n"
-  10907, 	"\xD7"
-  10908, 	"Clique Esquerda [O]   Clique Direita [X]   "
-  10909, 	"Clique Esquerda [★]   Clique Direita [▲]   "
-  10910, 	"Clique Esquerda [↓]   Clique Direita [□]   "
+  10907, 	"×"
+  10908, 	"Clique Esquerda: ○   Clique Direita: ×   "
+  10909, 	"Clique Esquerda: ★   Clique Direita: ▲   "
+  10910, 	"Clique Esquerda: ↓   Clique Direita: □   "
   10911, 	"Tile do topo esquerdo = Vazio"
 }
 
@@ -4867,7 +4867,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   10918, 	"Tileset copiado"
   10919, 	"Você quer deletar este Tileset?"
   10920, 	"Cortar Tileset"
-  10921, 	"Tileset deletado"
+  10921, 	"Tileset deletado."
   10922, 	"<"
   10923, 	">"
   10924, 	"|"
@@ -4901,7 +4901,7 @@ STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
   10944, 	"/  [%d] %s "
-  10945, 	"◇Caso: Escolha [%d]  %-40s↓"
+  10945, 	"◇Ramo: Escolha [%d]  %-40s ↓"
   10946, 	"▼ "
   10947, 	"■Interromper escolha"
   10948, 	"■Interromper mensagem"
@@ -4921,17 +4921,17 @@ LANGUAGE LANG_JAPANESE, 0x1
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  10960, 	" Não igual"
+  10960, 	" Não é igual"
   10961, 	" Bitwise AND"
   10962, 	" ] Caso↓"
   10963, 	"■Condição (String): "
   10964, 	"O Self deste Comum%d"
   10965, 	"Evento comum%d Self%d"
   10966, 	"S%d[%s]"
-  10967, 	"é igual ao"
-  10968, 	" não é igual ao"
-  10969, 	" contém"
-  10970, 	" começar com"
+  10967, 	"É igual"
+  10968, 	" Não é igual"
+  10969, 	" Contém"
+  10970, 	" Começar com"
   10971, 	"■Definir Variável: "
   10972, 	"Vinculado"
   10973, 	"Calculação de número real"
@@ -4954,8 +4954,8 @@ LANGUAGE LANG_JAPANESE, 0x1
   10985, 	" =<Copiar 1° linhaｰ> "
   10986, 	" =<Cortar 1° linha> "
   10987, 	" =<Cortar 1° caractere> "
-  10988, 	" =<Carregar os conteúdos do arquivos> "
-  10989, 	" =<→Exportar para arquivos> "
+  10988, 	" =<Carregar os conteúdos do arquivo> "
+  10989, 	" =<→Exportar para o arquivo> "
   10990, 	" =<→Pegar a lista de pastas> "
   10991, 	" =<Remover cadeia> "
 }
@@ -4970,7 +4970,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   10996, 	" =<→Exportar arquivos encriptado> "
   10997, 	" → "
   10998, 	"String na posição[%s]"
-  10999, 	"Entrada do teclado %s bytes %s %s"
+  10999, 	"Entrada de teclado %s bytes %s %s"
   11000, 	"[Cancelar]"
   11001, 	"[Substituir]"
   11002, 	"■Tecla Chave:"
@@ -5048,8 +5048,8 @@ STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
   11056, 	"ID do Evento"
-  11057, 	"Passável:Tile (✓:0,\xD7:1)"
-  11058, 	"Passável:Tile+Ev (✓:0,\xD7:1)"
+  11057, 	"Passável:Tile (✓:0,×:1)"
+  11058, 	"Passável:Tile+Ev (✓:0,×:1)"
   11059, 	"Número de chip do topo (1-31:auto, 32-:etc…)"
   11060, 	"Camada 1 | Número de chip (0:Transparente, 1-31:auto, 32-:etc)"
   11061, 	"Camada 2 | Número de chip (0:Transparente, 1-31:auto, 32-:etc)"
@@ -5513,11 +5513,11 @@ LANGUAGE LANG_JAPANESE, 0x1
   11409, 	"Inicio do padrão[%s] ←→ Fim do padrão[%s]  Intervalo(%s)Frames"
   11410, 	"■Efeito (Personagem): "
   11411, 	"■Efeito (Mapa): "
-  11412, 	"◇Caso:  Tecla Esquerda"
-  11413, 	"◇Caso:  Tecla Direita"
-  11414, 	"◇Caso:  Forçar saída"
-  11415, 	"-◇If else"
-  11416, 	"-◇Caso:  Cancelar"
+  11412, 	"◇Escolha:  Tecla Esquerda"
+  11413, 	"◇Escolha:  Tecla Direita"
+  11414, 	"◇Escolha:  Forçar saída"
+  11415, 	"-◇Else"
+  11416, 	"-◇Escolha:  Cancelar"
   11417, 	"◇Fim do Loop◇"
   11418, 	"◇Fim◇"
   11419, 	"■[L]Carregar Script: "
@@ -5740,7 +5740,7 @@ LANGUAGE LANG_JAPANESE, 0x1
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  11584, 	"Sobreposição de Sprite de personagem (Versão αlpha)"
+  11584, 	"Sobreposição de Sprite de personagem (Versão Alfa)"
   11585, 	"Sobreposição de padrão de imagem [0:Nenhum]"
   11586, 	"Mudar de altura"
   11587, 	"Padrão"
@@ -5895,7 +5895,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   11701, 	"Esperar[ms]"
   11702, 	"Screenshot(PNG)"
   11703, 	"Processo parar esperar [%s] ms"
-  11704, 	"Movimento por Pixel(Versão.βeta)"
+  11704, 	"Movimento por Pixel(Versão Beta)"
   11705, 	"X+[px]"
   11706, 	"Y+[px]"
   11707, 	"Arquivos de fontes (*.ttf)|*.ttf|All files(*.*)|*.*||"
@@ -5960,7 +5960,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   11751, 	"BOM"
   11752, 	"Interrupção forçada do evento principal"
   11753, 	"■[Pro] "
-  11754, 	"以下のファイルまたはフォルダを暗号化できませんでした。"
+  11754, 	"Não foi possível codificar o arquivo ou pasta a seguir."
   11755, 	"Falha na criptografia dos seguintes arquivos:\r\n\r\n<FILE>\r\n\r\nSe o arquivo é Japonês, tente mudar a localização para Japonês (Página do código \".932\") \r\nTente também alterar a criptografia. \r\n  =>  Localização atual:  <LANG>"
   11756, 	"Criptografia da v<X>"
   11757, 	"Use a criptografia mais recentes [Atual v<X>]"
@@ -5995,7 +5995,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   11776, 	"Axis-Y[\xB11000/Direct/XInput dual-use]"
   11777, 	"■Game.exe v3.233\r\n  [1] Corrigido um bug, onde o Evento de mapa não era apagado quando \"Apagar Evento\" era executado ao mesmo tempo quando troca a página.\r\n [2] Corrigido um bug, onde o valor da variável de referência subtrai para 1 e o número de página aumenta para 1 quando especifica a variável para \"Página\" do \"Call Event\".\r\n  [3] Corrigido um bug, onde a página do evento não alterava depois de 1 frame quando \"Call Event\" era executado com a página \"0\" depois de trocar para a página com condição de executar.\r\n \r\n   Para mudar como era antes, ajuste o comportamento para a versão \"3.21\"."
   11778, 	"■Game.exe v3.250\r\n  Na rota de movimento, os valores recentes do \"Self Variáveis do mapa\"  e \" Variável Normal\" que pode se mudado durante a rota de movimento é agora usado.\r\n  Para mudar como era antes, ajuste o comportamento para a versão \"3.233\"."
-  11779, 	"Versão do Game.exe foi fixado para [<VER>]. \r\n Estabilidade no futuro. Alterado na Conf. de Jogo Básica."
+  11779, 	"Versão do Game.exe foi fixado para [<VER>]. \r\n Estabilidade no futuro. Altere na Conf. de Jogo Básica."
   11780, 	"■Game.exe v3.270\r\n Corrigido bug onde o evento é executado duas vezes a cada passo dentro do \"raio de extensão\" do evento com \"Ao tocar jogador\" se o evento era impassável ou em azulejos \xD7.\r\n  Para mudar como era antes, ajuste o comportamento para a versão \"3.250\"."
   11781, 	"Alterar Z-Order"
   11782, 	"Z-Order"
@@ -6036,12 +6036,12 @@ LANGUAGE LANG_JAPANESE, 0x1
 {
   11808, 	"A função de proteção da chave foram atualizada. \r\nProtege usando a último proteção da mesma chave proteção atual para Conf. Básica do jogo, Eventos Comuns, todos os DB, dados do Tileset."
   11809, 	"Atualizar dados"
-  11810, 	"・【上記以外の場合】がある【条件分岐】より上に置いた【ラベルに飛ぶ】で、その条件判定を通らず【1】～【4】分岐内へ入ると、\r\n イベントや条件の種類によっては、ジャンプ先の分岐処理後に【上記以外の場合】まで実行されることがあります。\r\n ※いったん【分岐終了】まで通った後、下側から戻る場合は通常起きません。"
-  11811, 	" [Função importante da rotulo!] "
-  11812, 	"Se inserir o Debug no Comando a seguir, são mostrada as Informação na \"Janela de Debug\" durante a execução do テストプレイ. \r\n (Entra apenas 1 linha de cada vez, corretamente letras capitalizada e minuscula) \r\n\r\nValWatch:ON=2000009\r\n→Depois da execução, obter o valor da variável normal 9 (2000009),\r\n    visualiza o valor depois de ser acessado.\r\n\r\nPictureWatch:ON=123 Depois da execução, observa a imagem 123, \r\n visualiza as exatas informações ao fazer o processamento de imagem neste ID.\r\n\r\nMoveWatch:ON=-2\r\n → Depois da execução, exibe informação de ações feitas pelo o Líder (-2) e pelo evento de mapa (Maior ou igual que 0).\r\n\r\nPerformanceMonitor:ON:FRAME=1:TOP=10\r\n → 実行後、「1」フレームごとに\r\n　負荷上位「10」位までのイベントリストと\r\n　かかった処理時間を表示します。\r\n　FRAMEを増やすと表示頻度が減り、\r\n　その間の処理時間が合算されて表示されます。\r\n → ONをON2にするとデバッグウィンドウで表示されなくなります。\r\n　（システム文字列 SysS82 でのみ取得できます）\r\n → 「ON」を「FORCE」や「FORCE2」(ON2相当)にすると、\r\n　「非テストプレイ時にも」モニターをオンにできます。\r\n → 「:OVER=1.0」を追加すると1.0ms以上のものだけ表示\r\n → 「:NO_TITLE」を追加すると先頭行を非表示に\r\n → ※なお計測中はイベント負荷が高くなるので注意"
+  11810, 	"・Se \"Pular para rótulo\" foi colocado acima do comando de Condição com Else e usado para entrar\r\nramos 1-4 enquanto ignora a condição. Dependendo do evento ou tipo de condição,\r\no Else talvez execute depois que você pulou no ramo, é processado.\r\n\r\n*Normalmente, isso não ocorre quando retorna de baixo depois que a execução\r\njá passou do fim uma vez."
+  11811, 	"Cuidado: Função de rotulo!"
+  11812, 	"Ao inserir o comando Debug,\r\nirá exibir informações na Janela de Debug durante o teste.\r\n (Entra apenas 1 linha de cada vez, corretamente letras capitalizada e minuscula) \r\n\r\nValWatch:ON=2000009\r\n→Depois da execução, obter o valor da variável normal 9 (2000009),\r\n	visualiza o valor depois de ser acessado.\r\n\r\nPictureWatch:ON=123 Depois da execução, observa a imagem 123, \r\n visualiza as exatas informações ao fazer o processamento de imagem neste ID.\r\n\r\nMoveWatch:ON=-2\r\n → Depois da execução, exibe informação de ações feitas pelo Líder (-2) e pelo evento de mapa (Maior ou igual que 0). \r\n\r\nPerformanceMonitor:ON:FRAME=1:TOP=10\r\n →  Exibe informação de perfomance na lista de eventos durante 1 frame\r\n　Ajuste o FRAME para diminuir o número de informações mostrada.\r\n → Se ON é 2, não será mostrado na Janela de Debug.\r\n　(Pode obter usando SysS82)\r\n →  É possível ligar o monitoramento durante o teste se fazer FORCE e FORCE2 (Equivalente a ON 2) no \"ON\".\r\n → \":OVER=1.0\" exibe informação a cada 1.0ms.\r\n → \":NO_TITLE\" esconda informações da linha principal.\r\n → Dependendo da medida, pode haver lentidão nos eventos."
   11813, 	" [Truque de texto de debug] "
   11814, 	"Dados é protegido por uma versão mais nova e não pode ser lido. \r\n\r\nPor favor tenha a última versão do Editor."
-  11815, 	"■Game.exe v3.310\r\n  ●Corrigido bug onde o tempo de espera não ocorria quando \"Esperar\" era executado durante \"Preparar transição\".\r\n   Para mudar como era antes, ajuste o comportamento para a versão \"3.300\" (\"Esperar\" durante \"Preparar transição\" será quase desativado).\r\n  ●Movimento por Pixel agora é βeta. Na versão αlpha, as mudanças de direções e animações não funcionava na imagem de 4 direções, mas funcionava na imagem de 8 direções e a imagem de personagem T/TX não animava tanto em 4 e 8 direções.\r\n  Para mudar como era antes, ajuste o comportamento para a versão \"3.300\" ou anterior. "
+  11815, 	"■Game.exe v3.310\r\n  ●Corrigido bug onde o tempo de espera não ocorria quando \"Esperar\" era executado durante \"Preparar transição\".\r\n   Para mudar como era antes, ajuste o comportamento para a versão \"3.300\" (\"Esperar\" durante \"Preparar transição\" será quase desativado).\r\n  ●Movimento por Pixel agora é Beta. Na versão alpha, as mudanças de direções e animações não funcionava na imagem de 4 direções, mas funcionava na imagem de 8 direções e a imagem de personagem T/TX não animava tanto em 4 e 8 direções.\r\n  Para mudar como era antes, ajuste o comportamento para a versão \"3.300\" ou anterior. "
   11816, 	"Apesar do arquivo criptografado, não existe informação da chave de proteção no Editor.ini! \r\n Por favor entre de novo a chave de proteção."
   11817, 	"Na v3.31, os formatos dos dados do arquivo principal foram alterado, \r\nfeito backup na pasta \"AutoBackup_Before_Ver3.31\" dentro da pasta BasicData. \r\n(Game.dat, CommonEvent.dat, Sistema Database, Tileset.dat)\r\n\r\nCaso queira restaurar o EXE velho,\r\n por favor substitui pelo backup os conteúdos da pasta BasicData."
   11818, 	"Backup automático"
@@ -6063,7 +6063,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   11829, 	"■Game.exe v3.353\r\n  ●Corrigido bug onde a animação de movimento algumas vezes não tocava quando a posição X e Y do evento era alterado ao mudar o valor de variável da referência 9100000+.\r\n  Para mudar como era antes, ajuste o comportamento para a versão \"3.340\" ou anterior. (Ao fazer isso, a animação pode não tocar.)"
   11830, 	"■Game.exe v3.390\r\n  ●Corrigido bug quando \" o string não é convertido para \"\" quando \"Exportar DB para CSV\" do \"Gerenciar DB\" era executado.\r\n  Para mudar como era antes, ajuste o comportamento para a versão \"3.353\" ou anterior. (\" será salvo como está.)"
   11831, 	"Chave de proteção da criptografia v1.2 (v3.50+/Pré-carrega/Leitura rápida)"
-  11832, 	"Está sendo processado…… "
+  11832, 	"Está sendo processado… "
   11833, 	"ChaCha20 criptografia v<X> (Criptografia padrão/Grande Capacidade/Leitura média)"
   11834, 	"Quando \"Criar dados do Jogos\", arquivo sem a extensão \".wolfx\" serão deletado automaticamente no destino, não tem problema no desenvolvimento se existe ambos arquivo original e [.wolfx]  \r\n\r\n Além disso, pode especificar no nome do arquivo sem extensão a .wolfx no Editor. \r\nDurante execução do GamePro.exe, haverá tentativa em carregar o arquivo \".wolfx\" primeiro , se existe um \".wolfx\" então será priorizado primeiro. Essa função não está disponível no Game.exe!)"
   11835, 	"[Dicas de criptografia .wolfx]"
@@ -6097,7 +6097,7 @@ LANGUAGE LANG_JAPANESE, 0x1
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  11856, 	"Atravessar? [1:SIM 0:NÃO]"
+  11856, 	"Atravessa? [1:SIM 0:NÃO]"
   11857, 	"Direção do personagem [1↑+2←+4→+8↓]"
   11858, 	"Tiles é bancada? [1:SIM 0:NÃO]"
   11859, 	"Posição X (px) do Mapa (Adição em Zoom do Mapa)"
@@ -6128,7 +6128,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   11879, 	"Maior Delay [1- não existe]"
   11880, 	"Anterior do ID da Imagem [Não aceita:igual]"
   11881, 	"Próximo ID da Imagem [Não aceita:Igual]"
-  11882, 	"[Processo] ID de Evento de mapa executado por Confirmar/Ao tocar no frame atual [Nenhum: -1]"
+  11882, 	"[Processo] ID de Evento de Mapa executado por Confirmar/Ao tocar no frame atual [Nenhum: -1]"
   11883, 	"[Mouse] Mouse sobre a tela? [1:SIM]"
   11884, 	"Coordenadas na tela"
   11885, 	"Coordenadas (px) do ID do Evento + Raio de extensão (Adição com Zoom do mapa)"
@@ -6233,12 +6233,12 @@ LANGUAGE LANG_JAPANESE, 0x1
   11959, 	"User DB / 10AABBBBCC[A-Tipo B-Dados C-Campos]"
   11960, 	"Variable DB / 11AABBBBCC[A-Tipo B-Dados C-Campos]"
   11961, 	"System DB / 13AABBBBCC[A-Tipo B-Dados C-Campos]"
-  11962, 	"[Refere as variáveis] Inserir Caracteres Especiais"
-  11963, 	"Valor da variável normal X / \\v[X]"
+  11962, 	"Inserir Caracteres Especiais (Referêcias de Variáveis)"
+  11963, 	"Variável normal X / \\v[X]"
   11964, 	"Variável de reserva Y (0-9) do X / \\v?[X]"
   11965, 	"Variável string X / \\s[X]"
-  11966, 	"Valor selfX do Evento de Mapa atual / \\self[X]"
-  11967, 	"Valor SelfX do Evento Comum / \\cself[X]"
+  11966, 	"SelfX do Evento de Mapa atual / \\self[X]"
+  11967, 	"SelfX do Evento Comum / \\cself[X]"
 }
 
 STRINGTABLE
@@ -6247,9 +6247,9 @@ LANGUAGE LANG_JAPANESE, 0x1
   11968, 	"User DB (A-Tipo B-Dados C-Campos)  / \\udb[A:B:C]"
   11969, 	"Variable DB (A-Tipo B-Dados C-Campos)  / \\cdb[A:B:C]"
   11970, 	"System DB (A-Tipo B-Dados C-Campos)  / \\sdb[A:B:C]"
-  11971, 	"Alterar pelo valor da variável do System / \\sys[X]"
-  11972, 	"Alterar pelo valor da string do System / \\sysS[X]"
-  11973, 	"[Propriedades de textos] Inserir caracteres especiais"
+  11971, 	"Alterar pelo Variável (Número) do System / \\sys[X]"
+  11972, 	"Alterar pelo Variável (String) do System / \\sysS[X]"
+  11973, 	"Inserir caracteres especiais (Propriedades de textos)"
   11974, 	"Mudar o tamanho do texto a seguir / \\f[X]"
   11975, 	"Adição ao tamanho do texto / \\f+[X]"
   11976, 	"Definir o tamanho máximo da linha de fonte / \\m[X]"
@@ -6268,7 +6268,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   11984, 	"Trocar a fonte (0 - 3) / \\font[X]"
   11985, 	"Ativar Antialiasing da fonte / \\A+"
   11986, 	"Desativar Antialiasing da fonte / \\A-"
-  11987, 	"[Exibição de texto] Inserir Caracteres Especiais"
+  11987, 	"Inserir Caracteres Especiais (Exibição de texto)"
   11988, 	"Mensagem avança quando apertar / \\!"
   11989, 	"Esperar 0.25s / \\."
   11990, 	"Interromper a mensagem sem pressionar / \\^"
@@ -6279,14 +6279,14 @@ LANGUAGE LANG_JAPANESE, 0x1
   11995, 	"Mudar a posição inicial X / \\bx[?]"
   11996, 	"Define a âncora X do texto / \\ax[?]"
   11997, 	"Define a âncora Y do texto / \\ay[?]"
-  11998, 	"Mudar a velocidade de texto para ?? caracteres por segundos / \\sp[?]"
+  11998, 	"Mudar a velocidade de texto (Caracteres por segundos) / \\sp[?]"
   11999, 	"Mudar a altura da quebra de linha / \\space[?]"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12000, 	"Mostrar texto com ruby / \\r[Base String, Ruby Text]"
+  12000, 	"Mostrar texto com ruby / \\r[Texto Base, Texto Ruby]"
   12001, 	"Mostrar um ícone (icon<num>.png)/ \\i[?]"
   12002, 	"Mostrar ícone sem Antialiasing / \\iS[?]"
   12003, 	"Mostrar imagem [Nome do arquivo] / \\imgS[Nome do arquivo]"
@@ -6349,7 +6349,7 @@ LANGUAGE LANG_JAPANESE, 0x1
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12048, 	"Obter aperto normal;Espere até apertar;Obter ao apertar;Obter quando soltar;Obter quando segurar;"
+  12048, 	"Entrada Normal;Espere até apertar;Obter ao apertar;Obter quando soltar;Obter quando segurar;"
   12049, 	" [Entrada Normal] "
   12050, 	" [Apenas ao apertar] "
   12051, 	" [Apenas quando soltar] "
@@ -6400,7 +6400,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   12086, 	" Terminam com"
   12087, 	" Expressão regular combinam"
   12088, 	" =<Substituído com a expressão regular> "
-  12089, 	" =<Extrai dentro () com a expressão regular [Quebra de linha]> "
+  12089, 	" =<Extrai dentro do () com a expressão regular [Quebra de linha]> "
   12090, 	"Trancar rolagem Horizontal"
   12091, 	"Trancar rolagem Vertical"
   12092, 	"Substituir com expressão regular"
@@ -6434,8 +6434,8 @@ STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
   12112, 	"▼Matriz XY [%s] /Coluna X %s/Linha  Y %s\r\n▽%s"
-  12113, 	"Muda o tamanho da fonte do Ruby / \\fR[X]"
-  12114, 	"Muda a cor do Ruby (Refere ao SDB12) / \\cR[X]"
+  12113, 	"Mudar o tamanho da fonte do Ruby / \\fR[X]"
+  12114, 	"Mudar a cor do Ruby (Refere ao SDB12) / \\cR[X]"
   12115, 	"Arquivo de Eventos Comuns (*.common;*.txt)|*.common;*.txt|All files(*.*)|*.*||"
   12116, 	"Arquivo de saída de DB (*.db*;*.csv;*.txt)|*.db*;*.csv;*.txt|All files(*.*)|*.*||"
   12117, 	"Frames"
@@ -6462,11 +6462,11 @@ LANGUAGE LANG_JAPANESE, 0x1
   12133, 	"\r\nOutro "
   12134, 	" "
   12135, 	"Foi completado o processo de criptografia!"
-  12136, 	"Shift foi pressionado, criptografar de novo todos os arquivos dentro do Dados do jogo no logs. \r\nDeseja criptografar os arquivos a seguir?\r\n"
+  12136, 	"Shift foi pressionado, criptografar de novo todos os arquivos dentro do Dados do jogo nos logs. \r\nDeseja criptografar os arquivos a seguir?\r\n"
   12137, 	"Não descoberto arquivos necessário para a criptografia.\r\n(Todos arquivos .wolfx estão atualizados da último versão)\r\n"
   12138, 	"Números de arquivos não necessário para uma nova criptografia. "
   12139, 	"Copiado na área de transferência!"
-  12140, 	"Apagar juntos o arquivo \"%s\" e o Log?\r\nNormalmente seguro deletar vez. \r\n\r\nPressione o botão Shift para deletar o arquivo junto sem confirmar. \r\n (Pressiona o Ctrl para deletar o log, exceto o arquivo .wolfx sem confirmar)"
+  12140, 	"Apagar juntos o arquivo \"%s\" e o Log?\r\nNormalmente é seguro deletar. \r\n\r\nPressione o botão Shift para deletar o arquivo junto sem confirmar. \r\n (Pressiona o Ctrl para deletar o log, exceto o arquivo .wolfx sem confirmar)."
   12141, 	"Deletado o arquivo com log %s."
   12142, 	"Deletado apenas 1 item do Log."
   12143, 	"Arquivo \"%s\" não foi deletado! \r\n Processo interrompido."
@@ -6478,7 +6478,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   12144, 	"Os arquivos a seguir não estão no Dados do jogo atual!\r\n\r\n%s\r\n\r\nAntes de criptografar, coloque os arquivos no Dados do Jogo. (Pois não será possível criptografar de novo) \r\n Criptografar mesmo assim?"
   12145, 	"Localizado a chave de configuração do arquivo no Log! \r\n\r\n[ %s ]\r\n\r\nCriptografar a chave usando o do Log?\r\n\r\n Sim=criptografa usando a chave do log.\r\n Não=criptografa com a chave registrado agora."
   12146, 	"Execute código especial (Começar sempre do << )"
-  12147, 	"O Mapa é menor do que a Tela!"
+  12147, 	"O Mapa é menor do que a tela!"
   12148, 	" (Largura)"
   12149, 	" (Altura)"
   12150, 	"  Personagem talvez movam rapidamente durante o loop. "
@@ -6486,7 +6486,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   12152, 	"\"Compt. das imagens\" reduzido para a \"v<VER 2>\", \r\n pois o \"Ajustar versão do Game.exe\" era a abaixo da \"v<VER>\"."
   12153, 	"Dicas"
   12154, 	"Quando é ligado \"Mov.automático apenas 1 passo\" irá terminar o mov.automático depois de 1 passo e move para o próximo comando.\r\nQuando rastrear o alvo em movimento, se a opção está ligada e repetidamente executada o Mov.automático.\r\nO personagem irá até a última posição do alvo um passo de uma vez."
-  12155, 	"Nome do arquivo convertido, pois foi inserido caracteres inválidos, alterado da seguinte forma. \r\n"
+  12155, 	"Nome do arquivo convertido, pois foi inserido caracteres inválidos. Alterado da seguinte forma: \r\n"
   12156, 	"(Sem imagem. Apenas o líder irá passar, os Eventos não irão.)"
   12157, 	"Tarefa"
   12158, 	"Feito"
@@ -6501,8 +6501,8 @@ LANGUAGE LANG_JAPANESE, 0x1
   12162, 	"←  Mova para a \r\n tarefa"
   12163, 	"Lista de Tarefa (Ainda pra ser implementado)"
   12164, 	"Deseja excluir?\r\n(Pule a confirmação ao aperta o botão enquanto segura Shift)"
-  12165, 	"▽Fecha"
-  12166, 	"△Abra os campos"
+  12165, 	"▽Fechar"
+  12166, 	"△Abrir"
   12167, 	" □ Altera configuração do Mapa."
   12168, 	"Altere configuração do mapa com as opções acima."
   12169, 	"Possíveis direções de passagem do Tile: [1↑+2←+4→+8↓] "
@@ -6589,104 +6589,104 @@ LANGUAGE LANG_JAPANESE, 0x1
   12230, 	"Volume 0% fica mudo (Padrão);Volume 0% é igual 100% (Velho);"
   12231, 	"■Game.exe　Ver3.685\r\n●[Definir variável+/Imagem] Corrigido bug onde o tamanho horizontal da imagem, recebia um valor menor de linha com Definir variável+. ao exibir a cadeia como imagem incluía [\\-[?] (Espaçamento das fontes)] e [Linha horizontal do Configuração Básica do Jogo)\r\n●[Definir Variável+ /Imagem] Corrigido erro de tamanho na janela de divisão horizontal e vertical da imagem.(Sempre retorna para 1)\r\nPara mudar como era antes, ajuste o comportamento para a versão \"3.668\"."
   12232, 	"Setas do teclado numérico ativo (Padrão);Setas do teclado numérico desativado (Velho);"
-  12233, 	"■Game.exe　Ver3.692\r\n●[動作指定/一時消去] 「動作指定」中のイベントが「一時消去」されたあとも動作し続けてしまうバグを修正\r\n●[DB操作] タイプやデータが存在しないエラーが期待通り出なかった問題を修正\r\n  →　もしこれらの仕様を使用していて挙動が意図通りでなくなってしまった場合や、予期しないDBエラーが出てしまう場合は、バージョン調整を「旧Ver3.685時点の挙動」以前に戻してください。"
-  12234, 	"元に戻す(&U)\tCtrl+Z"
-  12235, 	"切り取り(&T)\tCtrl+X"
-  12236, 	"コピー(&C)\tCtrl+C"
-  12237, 	"貼り付け(&V)\tCtrl+V"
-  12238, 	"削除(&D)\tDel"
-  12239, 	"全て選択(&A)\tCtrl+A"
+  12233, 	"■Game.exe　Ver3.692\r\n●[Ação de Entrada/Deleta uma vez]  Corrigido bug onde um evento com sucessão de ação ativava [Deletar uma vez] durante a entrada de ação.\r\n●[Manugear DB]Corrigido quando um erro de tipo e dados não exibia como esperado.\r\n  → Se deseja reter o comportamento, altere a versão do jogo para versão \"3.685\"."
+  12234, 	"Desfazer(&U)\tCtrl+Z"
+  12235, 	"Cor&tar\tCtrl+X"
+  12236, 	"&Copiar\tCtrl+C"
+  12237, 	"Colar(&V)\tCtrl+V"
+  12238, 	"&Deletar\tDel"
+  12239, 	"Selecionar tudo(&A)\tCtrl+A"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12240, 	" / [ｴﾌｪｸﾄなし値]"
-  12241, 	"MCPサーバーを起動しました。\r\nhttp://127.0.0.1:%d/woditor_mcp"
-  12242, 	"MCPサーバーの起動に失敗しました。\r\n%s"
-  12243, 	"MCPサーバーを停止しました。"
-  12244, 	"MCP コモンイベント変更"
-  12245, 	"MCP DB変更"
-  12246, 	"MCP ゲーム基本設定変更"
-  12247, 	"MCP マップイベント変更"
-  12248, 	"MCP 保存要求"
-  12249, 	"MCPクライアントからコモンイベント %d - %d の変更要求が届きました。"
-  12250, 	"MCPクライアントから%s タイプ %d - %d の変更要求が届きました。"
-  12251, 	"MCPクライアントからゲーム基本設定の変更要求が届きました。"
-  12252, 	"MCPクライアントから現在マップのイベント変更要求が届きました。"
-  12253, 	"\r\n\r\n適用前の内容は MCP_Backup に保存されます。"
-  12254, 	"\r\n適用しますか？"
-  12255, 	"MCPクライアントからプロジェクト保存要求が届きました。\r\n\r\n現在の編集内容を保存しますか？"
+  12240, 	"/ [Sem Ajustes de Efeitos]"
+  12241, 	"Servidor MCP iniciado\r\nhttp://127.0.0.1:%d/woditor_mcp"
+  12242, 	"Falha em iniciar servidor MCP.\r\n%s"
+  12243, 	"Servidor MCP interrompido."
+  12244, 	"MCP - Alteração de eventos comuns"
+  12245, 	"MCP - Alteração de DB"
+  12246, 	"MCP - Alteração de Configuração Básica de Jogo"
+  12247, 	"MCP - Alteração de Evento de Mapa"
+  12248, 	"MCP - Solicitação de salvar"
+  12249, 	"Servidor MCP: Solicitação de alteração de Eventos comuns do  %d até %d."
+  12250, 	"Servidor MCP: Solicitação de alteração do %s dos tipos %d até %d."
+  12251, 	"Servidor MCP: Solicitação de alteração de Configuração básica de jogo."
+  12252, 	"Servidor MCP: Solicitação de alteração de eventos do mapa atual."
+  12253, 	"\r\n\r\nConteúdos atuais serão salvos no MCP_Backup antes da aplicação."
+  12254, 	"\r\nAplicar?"
+  12255, 	"Cliente MCP: Solicitação de salvar o projeto. /r/n/r/nDeseja salvar as alterações atuais?"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12256, 	"\r\n\r\nDiff preview:\r\n"
-  12257, 	"...diff output was truncated...\r\n"
-  12258, 	"(No text diff)\r\n"
-  12259, 	"ブラウザウディタ公式（ruka様のCi-en）ページを開きますか？\r\n\r\nhttps://ci-en.net/creator/12702"
-  12260, 	"セーブ (Save/SaveDataXX.savに)"
-  12261, 	"ロード (Save/SaveDataXX.savから)"
+  12256, 	"\r\n\r\nPré-visualização de Diff:\r\n"
+  12257, 	"...saída de diff foi truncado"
+  12258, 	"(Sem texto de diff)\r\n"
+12259, 	"Abrir página oficial sobre Browser Woditor(ci-en)?\r\n\r\nhttps://ci-en.net/creator/12702"
+  12260, 	"Salvar no Save/SaveDataXX.sav"
+  12261, 	"Carregar do Save/SaveDataXX.sav"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12326, 	"変更: 追加%d行 / 削除%d行 / 修正%d行"
-  12327, 	"テキスト差分はありません。"
-  12331, 	"MCPサーバー切替画面 [%s]"
-  12332, 	"MCPサーバー切替画面"
+  12326, 	"Linhas: %d Audição  / %d Deletado  / %d Corrigido"
+  12327, 	"Não há diferença de texto."
+  12331, 	"Servidor MCP [%s]"
+  12332, 	"Servidor MCP"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12338, 	"実行中"
-  12339, 	"停止中"
-  12340, 	"状態: %s"
+  12338, 	"Em processo"
+  12339, 	"Interropido"
+  12340, 	"Status: %s"
   12341, 	"http://localhost:%d/woditor-mcp"
-  12342, 	"MCPクライアントからコモンイベント %d の変更要求が届きました。"
-  12343, 	"MCPクライアントから%s タイプ %d [%s] の変更要求が届きました。"
-  12344, 	"MCPクライアントから%s タイプ %d [%s] データ %d の変更要求が届きました。"
-  12349, 	"しない"
-  12350, 	"1秒"
-  12351, 	"3秒"
+  12342, 	"Cliente MCP: Solicitação de alteração do Eventos Comuns %d ."
+  12343, 	"Cliente MCP: Solicitação de alteração do %s Tipo %d [%s]."
+  12344, 	"Cliente MCP: Solicitação de alteração do %s Tipo %d [%s], Dados %d."
+  12349, 	"OFF"
+  12350, 	"1s"
+  12351, 	"3s"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12352, 	"5秒"
-  12353, 	"10秒"
-  12354, 	"残り%d秒"
-  12355, 	"自動取り込み停止中"
-  12356, 	"MCP マップ変更"
-  12357, 	"MCPクライアントから現在マップの変更要求が届きました。"
+  12352, 	"5s"
+  12353, 	"10s"
+  12354, 	"Resta %ds"
+  12355, 	"Importação automática OFF"
+  12356, 	"Alteração de Mapa MCP"
+  12357, 	"Cliente MCP: Solicitação de alteração do mapa atual."
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12368, 	"MCP マップ新規作成"
-  12369, 	"MCPクライアントから新規マップ作成要求が届きました。\r\n\r\nマップID: %d\r\n名前: %s\r\nファイル: %s\r\n\r\n作成しますか？"
+  12368, 	"Criação de Mapa MCP"
+  12369, 	"Cliente MCP: Solicitação de criar novo mapa.\r\n\r\nID do Mapa: %d\r\nNome do Mapa: %s\r\nArquivo: %s\r\n\r\nDeseja criar?"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12462, 	"Read mode. For kind=database: type_list/summary/schema/data_list/data/data_detail (data_detail adds a patch conflict token). For kind=asset: info/image/audio/text; text is limited to UTF-8 .txt files under Data/Text and returns structure, references, and content_state_token for conflict-checked apply_text. For kind=map_tile_image: info/sheet/tile; image means sheet unless a tile ID is provided."
+  12462, 	"Modo leitura. Para kind=database:type_list/summary/schema/data_list/data/data_detail (data_detail adiciona um token de conflito de patch). Para kind=asset: info/image/audio/text; O texto é limitado para UTF-8 arquivos .txt sobre Data/Text e retorna estruturas, referências, e content_state_token para conflict-checked apply_text. Para kind=map_tile_image: info/sheet/tile; \"image\" significa \"sheet\" a menos que um ID de tile é providenciado."
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12466, 	"The requested asset mode is not supported for this file type."
-  12467, 	"Asset file is larger than max_bytes, so file content was not returned."
-  12471, 	"マップ比較"
-  12472, 	"TXT比較"
-  12473, 	"マップ変更: %dマス / 表示 %d/%d"
-  12474, 	"マップチップ差分はありません。"
+  12466, 	"O modo asset não é suportada para este tipo de arquivo."
+  12467, 	"O arquivo de asset é maior que max_bytes, os conteúdos não foram retornado."
+  12471, 	"Comparação de Mapa"
+  12472, 	"Comparação de TXT"
+  12473, 	"Mapa alterado: Máximo %d / Exibindo %d/%d"
+  12474, 	"Não há diferença no azulejo de Mapa."
 }
 
 STRINGTABLE
@@ -6701,148 +6701,148 @@ LANGUAGE LANG_JAPANESE, 0x1
   12520, 	"https://smokingwolf.github.io/tool_wolf_rpg_editor/help/02ver_ajust.html"
   12521, 	"https://smokingwolf.github.io/tool_wolf_rpg_editor/help/04ev_string_specialcode.html#secret_code"
   12522, 	"https://smokingwolf.github.io/tool_wolf_rpg_editor/help/04ev_keyinput.html#keycode"
-  12523, 	"データベースが修正されています。\r\n閉じる前に保存しますか？"
+  12523, 	"Houve alteração no database. \r\nDeseja salvar antes de fechar?"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12528, 	"MCP変更履歴/復元"
-  12529, 	"MCP変更履歴/復元"
-  12530, 	"閉じる"
-  12531, 	"〔復元〕"
-  12532, 	"◆ バックアップ復元: "
-  12533, 	"対象"
-  12534, 	"日時"
-  12535, 	"変更内容（AI申告の意図）"
-  12536, 	"対象: すべて"
-  12537, 	"コモンイベント"
-  12538, 	"データベース"
-  12539, 	"マップ"
-  12540, 	"ゲーム基本設定"
-  12541, 	"%d件"
-  12542, 	"コモンEv %d"
-  12543, 	"コモンEv %d-%d"
+  12528, 	"MCP Alteração de Histórico/Restauração "
+  12529, 	"MCP Alteração de Histórico/Restauração"
+  12530, 	"Fechar"
+  12531, 	"(Restaurado)"
+  12532, 	"◆Restaurar do Backup:"
+  12533, 	"Alvo"
+  12534, 	"Data/Tempo"
+  12535, 	"Descrição de alteração (IA)"
+  12536, 	"Alvo: Tudo"
+  12537, 	"Eventos comuns"
+  12538, 	"Database"
+  12539, 	"Mapa"
+  12540, 	"Configuração Básica de Jogo"
+  12541, 	"%d Entradas"
+  12542, 	"Evento Comum %d"
+  12543, 	"Eventos Comuns %d-%d"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12544, 	"%s ﾀｲﾌﾟ%d"
-  12545, 	"%s ﾀｲﾌﾟ%d ﾃﾞｰﾀ%d"
-  12546, 	"%s ﾀｲﾌﾟ%d-%d"
-  12547, 	"ユーザーDB"
-  12548, 	"可変DB"
-  12549, 	"システムDB"
-  12550, 	"マップ %s"
-  12551, 	"マップ %s Ev%d"
-  12552, 	"ゲーム基本設定"
-  12553, 	"履歴を選んで「対象の内容をこの時点に戻す」を押すと、その変更を適用する前の内容に戻せます。戻した内容は〔復元〕として先頭に記録され、いつでも戻す前へ戻せます。"
-  12554, 	"選択中: %s ─ 戻すと、この変更を適用する前の内容になります。"
-  12555, 	"選択中: %s ─ バックアップファイルが見つからないため復元できません。"
-  12556, 	"復元しました。先頭に〔復元〕として記録され、その行を選んで戻すと復元前（修正後）の内容へ戻せます。"
-  12557, 	"〔復元〕%s の変更を取り消し（対象: %s）"
-  12558, 	"この履歴に対応するバックアップファイルが見つかりません。"
-  12559, 	"バックアップファイルを読み込めませんでした。\r\n%s"
+    12544, 	"%s Tipo %d"
+  12545, 	"%s Tipo %d Dados %d"
+  12546, 	"%s Tipos %d-%d"
+  12547, 	"UserDB"
+  12548, 	"VariableDB"
+  12549, 	"System DB"
+  12550, 	"Mapa %s"
+  12551, 	"Mapa %s Evento%d"
+  12552, 	"Configuração Básica de Jogo"
+  12553, 	"Escolha no histórico, o ponto para restaurar os conteúdos antes da alteração. Isso adiciona um [Restaurado], para você desfazer da restauração caso necessário."
+  12554, 	"Seleção atual: %s - Isso vai restaurar os conteúdos antes da alteração."
+  12555, 	"Seleção atual: %s - Não foi possível restaurar, arquivo de backup não foi encontrado."
+  12556, 	"Restaurado. Entrada de [Restaurado] adicionado no topo. Restaurando daqui vai retornar os conteúdos antes da restauração (Depois da alteração original)."
+  12557, 	"Desfazer alteração do [Restaurado]:  %s (Status:%s)"
+  12558, 	"Não foi encontrada a pasta de backup correspondente a este registro."
+  12559, 	"Falha em carregar a arquivos de backup.\r\n%s"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12560, 	"復元は適用されませんでした。\r\n%s"
-  12561, 	"この履歴の種類は自動復元に対応していません。Backupフォルダ内のTXTを手動で確認してください。"
-  12562, 	"MCP バックアップ差分表示"
-  12563, 	"%s のバックアップとの差分です。（左=現在 / 右=この時点に戻した場合の内容）※この画面は閲覧のみです"
-  12564, 	"このバックアップはマップ「%s」のものです。差分を見るには対象マップを開いてください。\r\n（「対象の内容をこの時点に戻す」は対象マップを自動で開いてから確認画面を出します）"
-  12565, 	"DB TXTのDATATYPEが不正です。数値項目は1000から、文字列項目は2000から、それぞれ重複や欠番なしの連番にしてください。"
-  12566, 	"コモンイベントまたはタイルセットを現在の末尾から連続追加する場合だけtrueにします。既存範囲の途中や空きIDを作る拡張はできません。"
-  12567, 	"\r\n\r\n※ コモンイベント総数を末尾へ拡張します。追加されたIDは適用後もプロジェクト構造に残ります。"
-  12568, 	"test_play action=run_scenarioで順に実行するステップ配列です。入力、step_logic（frames/keys/pause_after/timeout_ms）、expect_var、wait_until_var（scope/index/op/value/timeout_ms/poll_ms）、メッセージ検査、エラー検査、screenshotを指定できます。最初の失敗で停止します。"
-  12569, 	"test_play action=stepで指定フレームの完了を待つ上限ミリ秒です。MCP自動テスト起動時だけ使用できます。"
-  12572, 	"MCPのAI入力とシナリオではF1～F12を使用できません。作品側の入力と同時にWOLF本体・エディター側の機能が発動する可能性があります。競合しない基本キー、またはtest_playのgame_argsを使用してください。"
-  12573, 	"test_playのgame_argsが不正です。最大32個の文字列配列で指定し、各要素は制御文字を含まない「--長形式オプション」にしてください。オプション名に使える文字はASCII英数字と「_」「-」だけです。上限は1要素1024文字、合計8192文字です。--mcp-*、--wolf-*、エンジン予約名、同じオプション名の重複、引用符は使用できません。"
-  12574, 	"test_playのgame_argsは、新しいGame.exeを起動するときだけ指定できます。現在のテストプレイをstopしてから、game_args付きのaction=startをやり直してください。"
-  12575, 	"action=start専用です。作品固有の「--長形式オプション」を、新しく起動するGame.exeへ1回だけ渡し、SysS75から読めるようにします。すでにGame.exeが実行中なら先にstopしてください。実効値はstart/statusのgame_args_jsonへ返します。"
+  12560, 	"Restaurar não foi aplicado. \r\n%s"
+  12561, 	"Estes históricos não é suporta restauração automatica. Confirme os arquivos TXT na pasta de backup."
+  12562, 	"Diferença de Backup MCP"
+  12563, 	"Diferença de Backup %s (Esquerda: Atual / Direita: Depois de restaurar) *Esta janela é apenas para leitura."
+  12564, 	"Backup para o mapa: %s. Abra o mapa para ver as diferenças.\r\n (\"Restaurar neste ponto\" automaticamente abre o mapa antes da confirmação.)"
+  12565, 	"\"DATATYPE\" do DB TXT invalido. Os itens numéricos devem começar no 1000 e os itens de cadeia no 2000, sem números faltando, ou duplicados."
+  12566, 	"Defina para \"true\" apenas quando anexar os eventos comuns ou \"Tileset\" no fim da linha atual. Não é possível adicionar espaços ou extender no \"ID\"."
+  12567, 	"\r\n\r\nQuando aplicar: A listas de Eventos comuns será expandida até o fim. Os \"ID\" adicionados, ficam na estrutura do projeto."
+  12568, 	"Escolha de passos executado em ordem pelo test_play action=run_scenario. Pode especificar entradas, screenshorts, inspeção de mensagem, inspeção de erro, step_logic（frames/keys/pause_after/timeout_ms), expect_var e wait_until_var（scope/index/op/value/timeout_ms/poll_ms). Interrompe na primeira falha."
+  12569, 	"O limite de espera em milissegundos de um frame especificados para completar com test_play action=step. Apenas utilizado durante o teste automático de MCP."
+  12572, 	"MCP: F1 até F12 não é permitido em script e entrada de IA. Pois podem executar funções do Editor, Engine Wolf e influenciar o projeto. Utilize game_args do test_play ou teclas que não cause conflito."
+  12573, 	"game_args do test_play invalido. Especifique maior do que 32 cadeias; cada elemento deve contém \"--long-option\" se controle de carateres. Os nomes das escolhas devem ser letras inglês ASCIIm digítos,_ e -. Limites de 1024 caracteres por 1 item. (8182 em total.). Não utilize commas, escolhas duplicadas, nomes reservados a engine, --mcp* e --wolf*."
+  12574, 	"Apenas pode especificar o game_args do test_play durante a inicialização de um novo Game.exe. Pare o teste atual, em seguida, reinicie action=start com game_args."
+  12575, 	"Apenas para uso action=start. Irá carregar o \"--long-options\" quando executar um novo Game.exe, permitindo ler com SysS75. Pare o Game.exe se estiver em exercução. Retorna valor em game_args_json para o status/start."
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12581, 	"MCP タイルセットTXT適用"
-  12582, 	"MCPクライアントからタイルセット %d～%d の変更要求が届きました。"
-  12583, 	"tileset_idとtextを指定してください。既存タイルセット、または現在の末尾へ連続追加する位置だけを対象にできます。"
-  12584, 	"タイルセットTXTを読み込めませんでした。read_data kind=tilesetで現在のTXTを読み直してください。"
-  12585, 	"MCP用タイルセットTXTの構造が不正です。read_data kind=tilesetで現在形式を読み直し、欠けていない全文を生成してください。このMCP専用検査は手動TXT読込には影響しません。"
-  12586, 	"タイルセットTXTの適用範囲が現在の一覧外です。末尾追加は現在件数の位置からallow_expand=trueを指定した場合だけ可能です。"
-  12587, 	"\r\nタイルセット総数を末尾へ拡張します。既存タイルセットIDの並びは変更しません。\r\n"
-  12588, 	"MCP処理中に内部エラーが発生したため、この要求だけを中止しました。対象データをEditorで開いて保存し直し、再試行してください。再発する場合はツール名と引数を添えて報告してください。"
-  12589, 	"マップEV %d:%s  ページ%d  行%d  %s"
-  12590, 	"コモンEV %d:%s  行%d  %s"
-  12591, 	"EV %d:%s  [イベント名]"
+  12581, 	"Aplicar TXT de Tileset MCP"
+  12582, 	"Cliente MCP: Solicitação de alteração do Tileset %d até %d ."
+  12583, 	"Especifique o texto e \"tileset_id\". Apenas Tileset existente, ou audição até o fim da lista atual são direcionado."
+  12584, 	"O TXT de Tileset não foi carregado. Recarregue o TXT atual com read_data kind=tileset."
+  12585, 	"TXT de Tileset MCP inválidos. Gere um texto completo sem omissão ao recarregar o formato atual com read_data kind=tileset. A validação de MCP não influencia na importação de TXT."
+  12586, 	"A quantidade no TXT de Tileset está fora da lista atual. Apenas é possível adicional no final, se especificado o \"allow_expand=true\" e a quantidade começa na contagem atual."
+  12587, 	"\r\nA lista de Tileset será expandido até o fim. As ordens dos ID de Tileset existente não será alterado.\r\n"
+  12588, 	"Um error interno ocorreu durante processo de MCP, interrompido apenas este perdido. Abra e salve de novo os dados especificados no Editor. Se persistir, reporte o nome da ferramenta e os parâmetros."
+  12589, 	"Evento de Mapa %d:%s  Página %d  Linha %d  %s"
+  12590, 	"Evento Comum %d:%s  Linha %d  %s"
+  12591, 	"Evento %d:%s [Nome de evento]"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12592, 	"AutoTXT/TXTまたは変更意図に、データ損失を示す文字（Unicode置換文字、NUL、不正な制御文字、既存日本語の疑問符化、または典型的な文字化け）が検出されたため、反映前に処理を中止しました。exec_command等の標準出力を経由させず、read_dataのUnicode本文を直接取り直してから再実行してください。正当な疑問符表現なら suppress_warnings:[\"W18\"] を明示してください。"
-  12593, 	"既知の文字列コード直前にバックスラッシュが2本あります。AutoTXT本文では \\cself[0] や \\v[1] のように1本で記述します（JSON文字列リテラル上のエスケープ表記とは別です）。文字列コードを生表示する意図でなければ1本へ直してください。意図的なら suppress_warnings:[\"W17\"] を指定できます。"
-  12594, 	"非連続IDを入力順で一括取得する整数配列です（1～64件、重複不可）。common_event、またはdatabase mode=data/data_detailで使用できます。連続範囲は従来どおりidとcountを使い、idsとは同時指定しないでください。"
-  12595, 	"idsが不正です。1～64件の重複しない整数ID配列を指定し、id/count/rangeとは同時指定しないでください。存在するIDを確認して再実行してください。"
-  12596, 	"database mode=data/data_detailの範囲開始はid、件数はcountで指定してください。base_index、row_start、row_countはmap_tile_image専用のためdatabaseでは使用できません。"
-  12597, 	"commands検索を再開するコモンイベントIDです。前回結果のnext_common_idを指定してください。省略時は0です。"
-  12598, 	"commands検索を再開するコマンド添字です。前回結果のnext_command_indexをstart_common_idと一緒に指定してください。省略時は0です。"
-  12599, 	"commands検索の再開位置が範囲外です。前回結果のnext_common_idとnext_command_indexをそのまま指定するか、両方を0へ戻して再実行してください。"
-  12600, 	"\r\ncomplete=%d\r\nchecked=%d\r\neffective_max_commands=%d\r\nnext_common_id=%d\r\nnext_command_index=%d\r\n"
-  12601, 	"文字列に連続した疑問符または典型的なUTF-8/Shift-JIS誤変換列があり、文字化けの可能性があります。標準出力経由の本文なら適用せず、read_dataからUnicode本文を直接取り直してください。正当な文字列なら suppress_warnings:[\"W18\"] を指定できます。"
-  12602, 	"idsによる一括取得結果が4MBを超えるため、途中で壊れたAutoTXT/JSONを返さず中止しました。idsを減らして複数回に分けて再実行してください。"
-  12603, 	"MCP処理中です（%s）"
-  12607, 	"The editor is busy.\nactive_tool=%s\nstarted_at=%s\nelapsed_seconds=%u\nforce_release=0\nrecovery=Wait for the active tool to finish, then retry. Automatic force release is disabled to protect editor data."
+  12592, 	"Interrompido processo antes de atualizar, pois a alteração ou AutoTXT/TXT contém caracteres com possível perda de dados (Caracteres de substituição Unicode, NUL, controle de caracteres errado e sinal de interrogação, ou corrompido em caracteres japoneses.). Não passe o texto através de saída padrão do exec_command ou ferramentas similares; Releia o texto UNICODE diretamente com read_data e reinicie. Se o sinal de interrogação é intencional, utilize suppress_warnings:[\"W18\"]."
+  12593, 	"Há 2 barras inversas (\\) antes de um código de cadeia reconhecida. Em AutoTXT se utiliza 1 barra inversa como \\cself[0] e \\v[1] (É diferente da expressão de escape em cadeia JSON literal). A menos que queira exibir um código de cadeia, reduza a barra inversa para 1. Se intencional, utilize suppress_warnings:[\"W18\"]."
+  12594, 	"Quantidades de inteiros para obter IDs não contíguos em ordem de entrada (1 a 64 entradas; sem duplicação). Disponível para common_event ou database mode=data/data_detail. Para o raio de contíguos, utilize id e contagem como antes. Não especifique ids juntos com eles."
+  12595, 	"Ids inválidos. Especifique em números inteiros unícos de 1 a 64 e não especifique junto com id/count/range. Confirme os ID existente e reinicie."
+  12596, 	"Para database mode=data/data_detail, especifique o id no início e conte como números de entradas. base_index, row_start e row_count, são para map_tile_image e não é possivel utilizar no database."
+  12597, 	"ID de evento comum em que retorna um comando de procura. Especifique o \"next_command_in\" do ultímo resultado. Valor padrão 0."
+  12598, 	"Index de comando em que retorna um comando de procura. Especifique o \"next_command_index\" do ultímo resultado junto com \"star_common_id\". Valor padrão 0."
+  12599, 	"Os comandos de procura está fora de alcançe. Especifique o \"next_common_id\" e \"next_command_index\" do resultado anterior sem alteração, ou resete ambos para 0 e reinicie."
+  12600, 	"\r\ncompleto=%d\r\nchecado=%d\r\neffective_max_commands=%d\r\nnext_common_id=%d\r\nnext_command_index=%d\r\n"
+  12601, 	"A cadeia contém possiveis erros de conversão de kanji UTF-8/Shift-JIS ou continuo questão de interrogação. Se  o texto veio de uma saída padrão, não aplique; releia o texto de Unicode com read_data. Se a cadeia é valído, utilize suppress_warnings:[\"W18\"]."
+  12602, 	"De acordo batch retrieval, os ids ultrapassaram 4MB, interrompido o processo sem truncar o AutoTXT/JSON. Reduza os ids e reinicie com múltiplos pedidos."
+  12603, 	"MCP em processo (%s)"
+  12607, 	"O editor está ocupado. \nactive_tool=%s\nstarted_at=%s\nelapsed_seconds=%u\nforce_release=0\nrecovery=Espere terminar a execução atual, depois resete. Início forçado automático está desligado para proteger os dados do editor."
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  12608, 	"DB操作(250)の内部DB種別は%sですが、名前指定されたタイプ「%s」はそのDBに存在しません（他DBでの一致: %s）。既存行を複製した場合は、演算子だけでなくDB target bit（CDB=0 / SDB=256 / UDB=512）も対象DBに合わせて再計算してください。意図的なら suppress_warnings:[\"W19\"] を指定できます。"
-  12609, 	"DBデータpatchの引数が不正です。textを省略し、単一ならdata_id、changesまたはdata_name（別名name）、apply時のexpected_data_tokenを指定してください。data_nameとnameの併記は不可です。複数なら単一用引数と混在させず、data_patches=[{data_id,expected_data_token,changes?,data_name?},...]を1～64件指定してください。名前のみならchangesを省略または空配列にできます。data_idは重複不可、changesは各64件・総数1024件以下です。read_data(kind=database, mode=data_detail, ids=[...])で対象とtokenを確認してください。"
-  12610, 	"DBデータpatchに不正または変更不要なレコードがあります。item_idは重複しない既存項目ID、valueは項目型に合う32bit整数または文字列にしてください。data_name/nameは直接保持名（id_load_type=0）用の文字列で、空文字は名前を消します。名前の改行・タブ・半角ダブルクォート・予約文字列<<COMMA>>、全値の文字化け文字・NUL・不正制御文字は使用できません。文字列と名前の合計は4Mi文字以下です。data_detailとschemaを読み直し、各レコードの名前か項目値に現在値との差を含めてください。"
-  12611, 	"対象DBデータは読取後に変更されています。確認画面やバックアップ作成は行っていません。read_data(kind=database, mode=data_detail, ...)で最新値とdata_state_tokenを取り直し、変更内容を再確認してから実行してください。"
-  12612, 	"database mode=data_detail、単一データpatch、またはdata_patches各要素の0始まりデータIDです。"
-  12613, 	"kind=databaseのレコード部分更新です。changesは0～64件の{item_id,value}。data_name（別名name、併記不可）は直接保持するDATANAME（id_load_type=0）の文字列で、空文字で消去、省略で維持します。名前だけならchangesを省略/[]にできます。名前に改行・タブ・半角ダブルクォート・<<COMMA>>は使えません。複数はdata_patches=[{data_id,expected_data_token,changes?,data_name?},...]を1～64件。ID重複不可、項目変更は総数1024件以下、文字列と名前は合計4Mi文字以下。各レコードに実変更が必要です。textと同時指定不可。項目定義・行数・名前の参照設定は維持します。"
-  12614, 	"DBレコード部分更新の競合検査tokenです。項目値・保存名・項目定義を検査します。直前のread_data mode=data_detailまたはvalidate_textが各data_idへ返したdata_state_tokenをそのまま指定してください。apply時とdata_patchesの各要素に必須です。"
-  12615, 	"MCP Data/Textテキスト更新"
-  12616, 	"MCPクライアントから Data/%s の更新要求が届きました。"
-  12617, 	"kind=text_assetではfileとtextを指定してください。更新できるのはData/Text内にすでに存在するUTF-8の.txtファイルだけです。"
-  12618, 	"Data/Textファイルが読取後に変更されています。確認・バックアップ・書込みは行っていません。read_dataで最新内容を読み直し、新しいcontent_state_tokenで再実行してください。"
-  12619, 	"Data/Textファイルのバックアップ作成または原子的保存に失敗しました。元ファイルを意図的に上書きしていません。空き容量とファイル権限を確認して再実行してください。"
-  12620, 	"kind=text_asset専用です。read_data mode=textが返したcontent_state_tokenを指定してください。apply_textでは必須で、古い値なら更新を拒否します。"
-  12621, 	"DBの適用前バックアップを作成できなかったため、DBデータを変更せず中止しました。MCP_Data/Backupの空き容量と書込み権限を確認してから再実行してください。"
+12608, 	"O Tipo Database interno do Gerenciar DB (250) é %s, porém o Tipo especificado com nome: \"%s\" não existe neste DB (Combina com outros DB: %s). Se você copiou uma linha existente, recalcule tanto o operador e o DB bit (CDB=0 / SDB=256 / UDB=512) para o DB como alvo. Se intencional, utilize suppress_warnings:[\"W18\"]."
+  12609, 	"Argumentos do Dados DB patch inválidos. Texto omitido. Para um simples patch, especifique data_id, alteração ou data_name (aliás: nome), e expected_data_token. Não especifique data_name e o nomes juntos. Para multíplos, não misture com argumentos de patch simples; especifique de 1 a 64, o data_patches=[{data_id,changes,expected_data_token},...]. Quando alterado apenas o nome, a alteração pode ser omitido ou definida como vazio. Os valores de data_id deve ser única; Limites de 64 entradas por patch (1024 no total). Cheque o alvo e tokens com read_data(kind=database, mode=data_detail, ids=[...])."
+  12610, 	"O patch de Dado DB é inválidos ou registros desnecessários. Cada item_id devem ser existente com um ID de item sem duplicar; o valor deve ser inteiros 32-bit ou a cadeia bate com o tipo de item. data_name/name deve ser uma cadeia diretamente do nome armazenado (id_load_type=0); uma cadeia vazio limpa o nome. Nomes não podem contém quebra de linha, separadores, aspas duplas, ou cadeia reservada <<COMMA>>, e nenhum valores deve contém caracteres trucados, NUL, ou caracteres inválidos. O tamanho combinado de cadeia e nomes não devem exceder 4 Mi caracteres. Releia data_detail e esquema, e confirme cada diferença de registro do valor atual pelo nome ou valor do item."
+  12611, 	"Os dados de DB como alvo foram alterados desde a leitura. Nenhuma tela de confirmação e backup foram criados. Releia os valores mais recentes e data_state_token com read_data(kind=database, mode=data_detail, ...), revise as alterações e depois reinicie."
+  12612, 	"Dados de ID baseados em 0 para database mode=data_detail, um simples patch de dado, ou cada elemento de data_patches."
+  12613, 	"Para registros parcialmente atualizados com kind=database. Aceita alterações de 1 a 64 entradas {item_id, value}, data_name (Alías: name; não especifique ambos) é uma cadeia armazenado no DATANAME (id_load_type=0). Uma cadeia vazia limpa o nome, enquanto omitir preserva. Quando alterado apenas o nome, a alteração pode ser omitido ou definida como vazio []. Nomes não podem contém quebra de linha, separadores, aspas duplas, ou cadeia reservada <<COMMA>>. Para múltiplos patches, especifique de 1 a 64, o data_patches=[{data_id,changes,expected_data_token},...]. Os valores de data_id deve ser única, alterações de itens são limitados por 1024 entradas em total, o tamanho combinado de cadeia e nomes não devem exceder 4 Mi caracteres. Cada registro deve contém uma alteração atual. Texto não pode ser especificado ao mesmo tempo. Definições de itens, contagem de linha e configurações de referência de nome são preservado."
+  12614, 	"Um token de cheque de conflito para atualização de registro DB. Cheque valores de itens, nome armazenado e definições de itens. Especifique o data_state_token como foi retornado para cada data_id ao imediatemente proceder read_data mode=data_detail ou validate_text call. Obrigatório quando aplicar e para cada elementos do data_patches."
+  12615, 	"MCP Data/Text Atualização"
+  12616, 	"Cliente MCP: Solicitação de atualização do Data/%s."
+  12617, 	"Especifique o parâmetros de texto e arquivo no kind=text_asset. Apenas arquivos .txt em UTF-8 sobre Data/Text podem ser atualizados."
+  12618, 	"Os dados de DB como alvo foram alterados desde a leitura. Nenhuma tela de confirmação, incluído backup e nada foi escrito. Releia os valores mais recentes com read_data e reinicie com um novo data_state_token."
+  12619, 	"Falha em criar backup ou salvar o arquivo Data/Text. O arquivo original não foi substituído. Confirme a autorização do arquivo e se há espaço livre, depois tente novo."
+  12620, 	"Apenas para kind=text_asset. Especifique o content_state_token retornado pelo read_data mode=text. Obrigatório para apply_text, atualizações são rejeitados se velho."
+  12621, 	"Falha em criar backup de DB antes de aplicar, processo interrompido sem alterações nos dados de DB. Confirme a autorização de diretório e se há espaço livre no MCP_Data/Backup, depois tente novo."
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  14000, 	"メモリーへ一時セーブ"
-  14001, 	"メモリーから読込"
-  14002, 	"メモリー消去"
-  14003, 	"イベント実行位置も保存する"
-  14004, 	"■データをメモリーへ一時セーブ："
-  14005, 	"■データをメモリーから読込："
-  14006, 	"■データのメモリーを消去："
-  14007, 	" [イベント実行位置も保存]"
-  14008, 	"メモリー操作はスロット番号0～99を指定してください。消去のみ-1で全消去できます。"
-  14009, 	"この試験コマンドを編集するにはPRIVATE_DEV版を使用してください。"
-  14013, 	"メモリースロット"
-  14014, 	"0～99番を指定。消去のみ-1で全消去。数値変数も使用できます。"
-  14015, 	"対象セーブデータ"
+  14000, 	"Memória (Salvar temporariamente)"
+  14001, 	"Memória (Carregar)"
+  14002, 	"Memória (Limpar)"
+  14003, 	"Salvar Ponto de Execução de Eventos"
+  14004, 	"■Dados até a Memória (Salvar temporariamente):"
+  14005, 	"■Dados até a Memória (Carregar):"
+  14006, 	"■Dados até a Memória (Limpar):"
+  14007, 	" [Salvar Ponto de Execução de Eventos]"
+  14008, 	"Especifique um slot de memória de 0 a 99. (Para limpar tudo, utilize -1)"
+  14009, 	"Utilize PRIVATE_DEV [versão] para editar este comando experimental."
+  14013, 	"Memória (Slot)"
+  14014, 	"Especifique de 0 a 99. Para limpar tudo, utilize -1. Permite números variáveis."
+  14015, 	"Dados de Saves como alvo:"
 }
 
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  14016, 	"※ｾｰﾌﾞﾃﾞｰﾀ0番は一時ﾌｧｲﾙとして扱われるので使用しないでください"
-  14017, 	"■Game.exe　Ver3.729\r\n●[変数操作+/ピクチャ] 文字列ピクチャ内で「\\my[?]」や「\\ay[?]」などにより表示位置を上へ戻した場合、「画像サイズ(縦)」にそれまでの最大下端が反映されないバグを修正（ピクチャの当たり判定にも影響します）\r\n●[変数操作+/マップイベント] ファイル名が「$.png」で終わるキャラチップが設定されたマップイベントから「キャラチップ縦分割数」を取得した場合、誤って4が返るバグを修正（正しくは1）\r\n  →　もしこれらの仕様を使用していて挙動が意図通りでなくなってしまった場合は、バージョン調整を「旧Ver3.692時点の挙動」以前に戻してください。"
-  14018, 	"コモンイベントが変更されています。\r\n閉じる前に保存しますか？\r\n（保存しない場合、変更が失われます）"
-  14019, 	"■Game.exe　Ver3.730\r\n●[文字列操作] 隠しコード「FIND_PATH」がマップのループ設定に対応（デフォルトでマップループを考慮した経路を返します。/LOOP_XY /NO_LOOPのようなオプションも追加）\r\n●[動作指定] 自動移動がループありマップに対応\r\n → 旧仕様に戻したい場合は、バージョン調整を「旧Ver3.729時点の挙動」以前に戻してください。"
+  14016, 	"Dados de Saves 0 é para uso temporário, portanto não utilize para salvar."
+  14017, 	"■Game.exe 3.729\r\n●(Definir Variável+/Imagem) Corrigido um bug onde ao mover a posição de texto superior em imagem de string usando caracteres especiais como \"\\my[Y]\" and \"\\ay[Y]\" ocorria altura da imagem ser menor que esperado. (Afetava a detecção da imagem.)\r\n●(Definir Variável+/Evento de Mapa) Corrigido um bug onde a divisão vertical de sprite de personagem para o evento de mapa usando um arquivo de sprite terminado com \"$.png\" retornava 4 em vez de 1.\r\n→ Se deseja reter esses comportamentos, altere a versão de Game.exe para Versão 3.692 ou mais velho."
+  14018,    "Houve alterações de Eventos Comuns.\r\nDeseja salvar antes de fechar?\r\n(Se não, as alterações serão perdidas.)"
+  14019, 	"■Game.exe 3.730\r\n●(Definir String) O código especial \"FIND_PATH\" suporta mapas em loop. (Por padrão, retorna o diretório considerando o mapa em loop. Novas opções como /LOOP_XY e /NO_LOOP foram adicionados.)\r\n●(Mover Routa) \"Mover Auto.\" suporta mapas em loop.\r\n→ Se não deseja reter esses comportamentos, altere a versão de Game.exe para Versão 3.729 ou mais velho."
 }
 
 STRINGTABLE
@@ -6875,10 +6875,10 @@ LANGUAGE LANG_JAPANESE, 0x1
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  32771, 	"\nCamada 1 (Troque com o número do teclado)"
-  32772, 	"\nCamada 2 (Troque com o número teclado)"
-  32773, 	"\nCamada 3 (Troque com o número teclado)"
-  32774, 	"\nnEvento (Troque com o número teclado)"
+  32771, 	"\nCamada 1 (Número 1 do teclado)"
+  32772, 	"\nCamada 2 (Número 2 do teclado)"
+  32773, 	"\nCamada 3 (Número 3 do teclado)"
+  32774, 	"\nCamada de Evento (Número 4 do teclado)"
 }
 
 STRINGTABLE
@@ -6899,7 +6899,7 @@ LANGUAGE LANG_JAPANESE, 0x1
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  32816, 	"\nComeçar Teste (Ctrl+T) Shift para forçar a execução de um novo processo)"
+  32816, 	"\nComeçar Teste (Ctrl+T). Shift para forçar a execução de um novo processo)"
   32818, 	"\nAtualizar a Visualização de Mapa com novo Tileset."
   32819, 	"\nCrie um Novo Mapa"
   32821, 	"\nMostrar mini manual"
@@ -6918,10 +6918,10 @@ LANGUAGE LANG_JAPANESE, 0x1
 {
   32836, 	"\nFerramenta de lápis"
   32837, 	"\nFerramenta de preencher(W)"
-  32838, 	"\nFerramenta de preenchimento quadrado(E)"
+  32838, 	"\nFerramenta de preenchimento retângular(E)"
   32841, 	"Desfazer(Apenas chips de mapa)[Ctrl+Z]"
   32843, 	"\nFerramenta de lápis(Q) [Tecla X para apagar. Aceita também em outras ferramentas]"
-  32846, 	"\nCria Dados de jogo, Pode também encriptar"
+  32846, 	"\nCria Dados de jogo, encriptação disponivel."
 }
 
 STRINGTABLE
@@ -6966,7 +6966,7 @@ LANGUAGE LANG_JAPANESE, 0x1
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  33077, 	"\nMostra mapa 2x (Ctrl+Rolo do Mouse para Mudar de Escala)"
+  33077, 	"\nMostra mapa 2x (Ctrl+rodinha do Mouse para alternar)"
   33084, 	"\nCamada 4 / Troque com Conf. Básica de jogo Pro/ As camadas 4 - 5 não exibirão na Versão grátis do Game.exe!"
   33085, 	"\nCamada 5 / Troque com Conf. Básica de jogo Pro/ As camadas 4 - 5 não exibirão na Versão grátis do Game.exe!"
 }
@@ -7146,11 +7146,11 @@ LANGUAGE LANG_JAPANESE, 0x1
 {
   61712, 	"Entre um inteiro."
   61713, 	"Entre um número."
-  61714, 	"Entre um inteiro entre %1 e %2."
-  61715, 	"Entre um número inteiro entre %1 e %2."
+  61714, 	"Entre um inteiro de %1 a %2."
+  61715, 	"Entre um número inteiro de %1 a %2."
   61716, 	"Entre não mais do que %1 caracteres."
   61717, 	"Selecione um botão."
-  61718, 	"Entre um inteiro entre 0 e 255."
+  61718, 	"Entre um inteiro de 0 a 255."
   61719, 	"Entre um inteiro positivo."
   61720, 	"Entre uma data e/ou tempo."
   61721, 	"Entre uma divisa."
@@ -7165,10 +7165,10 @@ LANGUAGE LANG_JAPANESE, 0x1
   61728, 	"Formato de arquivo inesperado."
   61729, 	"%1\nO arquivo não foi encontrado.\nVerifique se o caminho e nome do arquivo estão correto."
   61730, 	"O disco rígido destinado está cheio."
-  61731, 	"Não foi carregado o %1, ele está aberto por outro processo."
-  61732, 	"Não foi salvo no %1, ele está como apenas leitura ou aberto por outro processo."
-  61733, 	"Encontrado um erro enquanto carregava  %1."
-  61734, 	"Encontrado um erro enquanto salvava %1."
+  61731, 	"Não foi carregado o %1, ele está ocupado por outro processo."
+  61732, 	"Não foi salvo no %1, ele está como apenas leitura ou ocupado por outro processo."
+  61733, 	"Encontrado um erro ao carregar %1."
+  61734, 	"Encontrado um erro ao salvar %1."
 }
 
 STRINGTABLE
@@ -7235,9 +7235,9 @@ LANGUAGE LANG_JAPANESE, 0x1
 STRINGTABLE
 LANGUAGE LANG_JAPANESE, 0x1
 {
-  62001, 	"ファイル名の文字に問題があります。"
-  62002, 	"※この文字が内部的に分割されてしまっているため、ファイル名のこの文字をWindows上で入力し直してください。"
-  62003, 	"※この文字を別の一般的な日本語や半角英数字に書き換えてください。"
+  62001, 	"Nome do arquivo inválido."
+  62002, 	"Esta caracteres é dividido internamente, coloque de novo os caracteres no nome do arquivo em Windows."
+  62003, 	"Substituia por conjunto de caracteres de byte único ou caracteres japonês comuns."
 }
 
 STRINGTABLE
@@ -7247,7 +7247,7 @@ LANGUAGE LANG_JAPANESE, 0x1
   62178, 	"Checado"
   62179, 	"Misturado"
   62180, 	"Um ou mais documentos de salvamento automático foram encontrando."
-  62181, 	"Este foram recentemente salvos o documento atual é velho e contém mudanças feito antes de encerrar o aplicativo."
+  62181, 	"Este foram recentemente salvos, o documento atual é velho e contém mudanças feito antes de encerrar o aplicativo."
   62182, 	"Você deseja recuperar os documentos de salvamento automático?"
   62183, 	"Note que ao escolher em recuperar os documentos de salvamento automático, você deve salvar eles para substituir os documentos originais. Se você escolher em não recuperar os documentos de salvamento automático, eles serão excluído."
   62184, 	"Recupere os documentos de salvamento automático \nAbre as versões de salvamento automático em vez das versões salvas"

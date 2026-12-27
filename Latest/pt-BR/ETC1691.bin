@@ -1,667 +1,667 @@
 ﻿TITLE:
-最初に
+Introdução
 COMMENT:
-　これは初めての人向けの「スタートガイド」です！
-　このウィンドウを閉じても、メインウィンドウ上の「ヘルプ」から表示しなおせます！
-　閉じるときは、それだけ覚えてから閉じてくださいね。
+ Bem-vindo ao Woditor! 
 
-　このガイドには基本的な操作のほかに、ちょっとした【裏技】なども書かれています。
-　ぜひ、お時間のあるときに読んでみてください！
+　Este guia foi feito para quem está começando!
+　Esta janela aparece apenas uma vez, após fechar.
+　Para abrir de novo, clique em "Ajuda(H)" no menu superior!
 
-　ちなみに私はウディタの案内人、ウルファールです！
-　これからよろしくお願いしますね！
-　※ウディタ＝WOLF RPGエディターの略称
+　O guia vai te ensinar alguns fundamentos sobre o Woditor, incluído alguns truques.
+　Por isso, leia com calma!
+
+　Ah! E quem sou eu? Eu sou a Wolfarl! O seu guia! (Aquela com chapéu azul.)
+　OK! É isso! Vamos prosseguir?
+　("Woditor" é uma abreviação do Wolf RPG Editor.)
 ---
 TITLE:
-マップ新規作成(1)
+Criar um novo Mapa (1)
 COMMENT:
-【マップ作成の基本は「マップ選択」ウィンドウから！】
+Crie um Mapa com a Janela de Configurações de Mapa! — Wolfarl
 
-1. マップを新たに作るときは、まずメインウィンドウ上のメニューの「表示」→「マップ選択ウィンドウ」を開いておきます。
-　（もう「マップ選択」ウィンドウが出ているなら問題ありません！）
+1. Para criar um novo mapa, faça "Visualizar" → "Abrir Seleção de Mapa" no menu superior.
+　(Se a Janela de Seleção de Mapa já está aberta, não precisa fazer nada!)
 
-2. その[マップ選択]ウィンドウ内のツリーで好きな項目を選んで、[右クリック]→「新規マップ作成」を選ぶと、そこに「子のマップ」が作れます！
+2. No espaço vazio ou um item selecionado na lista, faça clique direito → "Criar novo mapa". Assim começará a criar um novo mapa na raiz do ramo!
 
-　でも、その際にマップの「設定」も必要になります。
-　「新規マップ作成」前に、次のページを開いておくといいですよ。
+　Contundo, é necessário configurar o mapa, antes de usá-la.
+　O próximo guia é sobre as configurações.
 ---
 TITLE:
-マップ新規作成(2)
+Criar um novo Mapa (2)
 COMMENT:
-【新規マップの設定、最初は最小限でOK！】
+Configurações mínimas para um Mapa OK! — Wolfarl
 
-1. 新規マップ作成時は、慣れないうちは[登録名]だけ設定しておけば、他は[初期値]のままで問題ありません。
-　以下の2つだけ注意しましょう！
+1. Quando configurar um novo mapa, apenas nomear é necessário, o valor de slot pode deixar como está.
 
-　- 保存フォルダとファイル名 → そのままで問題ありませんが、後からの変更は少し面倒です。必要なら今のうちに指定しましょう。
-　- 登録先 → [登録ID]はそのままでOKです。[登録名]だけは分かりやすい名前を付けましょう。
+Fique atento com duas coisas:
+　- Pasta de mapa e nome de arquivo → Pode deixar como padrão, porém pode ser complicado mudar depois. Portanto, altere quando necessário.
+　- Valor de Slot → ID de Slot deixe como está. Já o nome de registro vai dar o nome do mapa.
 
-2. 以下はあとからでも変更できる内容です。
+2. Os seguintes itens podem ser alterados depois:
 
-　- マップサイズ → 初期値だと「1画面分」のサイズになります。
-　- タイルセット → 使うものが分かっていれば選んでおきましょう。
-　- BGM・BGS・背景画像 → 設定は後からでも構いません。何もなければ無音で背景なしです。
+　- Tamanho do Mapa: Por padrão, tamanho é equivalente à tela.
+　- Tileset: Escolha o Tileset que deseja usar.
+　- BGM, BGS e Imagem de Fundo → Pode configurar depois. Incluído deixar em branco.
 ---
 TITLE:
-マップ設定の変更
+Configurar Mapa
 COMMENT:
-【「マップ設定」はあとからでも変えられる！】
+Ainda pode alterar a Configuração de Mapa depois! — Wolfarl
 
-1. 「マップ設定」はあとからでも変更可能です。
-　マップ上で「Ev」レイヤーに切り替え、どこでもいいので[右クリック]して出てくるメニューから[「このマップの設定」を開く]を選びましょう。
-　これで、いま開いているマップの「マップ設定」を変更できます。
+1. Se deseja fazer alteração na configuração do mapa atual.
+　 Selecionando a camada de evento (Número 4), faça clique direito para abrir o menu de contexto e escolha "Abrir a Configuração de Mapa".
+　 Isso vai abrir as configurações no mapa atual.
 
-2. [マップサイズ]や[タイルセット]、[BGM]、[BGS]、[背景]も「マップ設定」画面であとから変更できます。
-　なので、新規マップ作成時に慌てて全部設定しなくても大丈夫です。
+2. Na janela de configuração de mapa, pode alterar o Tamanho do Mapa, Tileset, BGM, BGS e Imagem de Fundo.
+　 Com isso, você agora sabe onde fazer ajuste de um mapa!
 ---
 TITLE:
-マップの描き方
+Editando o Mapa
 COMMENT:
-【マップの描き方、レイヤーに注意！】
+Preste atenção nas camadas! — Wolfarl
 
-1. マップを描くときは、まずメインウィンドウ左上あたりにある「1」「2」「3」「Ev」などのボタンのうち、「1」「2」「3」のレイヤーを選びます！
-　すると「マップチップ」ウィンドウが出てくるはずです。
+1. Para desenhar no mapa, clique no botão 1, 2 e 3 na janela principal. Este representam as 3 camadas!
+　 Quando clicar, vai abrir a janela de Maptile.
 
-2. 最初はまず「1」レイヤーを選んで、「マップチップ」ウィンドウから[左クリック]でチップを選び、地面や床を描いてみましょう。
-　レイヤー1は、いちばん下に敷く絵を描く場所、と思っておけばだいたいOKです！
+2. Escolha um chip com clique esquerdo na janela de Mapchip e depois tente desenhar no mapa.
+　 Use a camada 1 como chão do mapa!
 
-3. そのあと必要に応じて「2」「3」レイヤーに、壁や飾りなどを重ねていきます。
-　「下地を1」「重ねるものを2や3」と考えると分かりやすいですよ。
+3. Utilizes as camadas 2 e 3 para criar decorações, paredes e detalhes para o seu mapa!
+　 As camadas serão sobrepostas uma a outra, sendo 1 o mais baixo e 3 a mais alta.
 ---
 TITLE:
-マップ作成 便利TIPS1
+Dicas de Mapa (1)
 COMMENT:
-【マップを描くのが楽になるテクニック集！ その1！】
+Algumas dicas de criação de Mapa. — Wolfarl
 
-　「1」～「3」レイヤー選択時に……
+　Com as camadas de azulejos selecionadas.
 
-・「マップチップ」ウィンドウ上で[左クリック]ドラッグすると、範囲選択できます。
+Janela de Mapchip:
+- Clique esquerdo e arraste para selecionar vários chips aos mesmo tempo.
 
-・「メインウィンドウ」上で[右クリック]すると、選んだチップを「コピー」できます。
-　ドラッグすると「範囲コピー」もできますよ！
+Janela Principal: 
+- Clique direito para copiar um chip.
+  Arraste para copiar uma área de chip.
 
-・「メインウィンドウ」でチップが何もないところを[右クリック]すると、「消しゴム」（チップ0番）状態になります。
-　「マップチップ」ウィンドウの一番左上も「消しゴム」です。本当は透明チップですけどね。
-　「メインウィンドウ」上で「Xキー」を押しても消せますよ！
+- Clique direito no espaço vazio, troca para o apagador.
+　O apagador é o primeiro chip transparente na janela de Mapchip. (Chip 0)
+　Pode trocar pressionando X também!
 ---
 TITLE:
-マップ作成 便利TIPS2
+Dicas de Mapa (2)
 COMMENT:
-【マップを描くのが楽になるテクニック集！ その2！】
+Outras dicas de criação de Mapa. — Wolfarl
 
-・「メインウィンドウ」または「マップチップ」ウィンドウ上で、「スペースキー」または「マウス中クリック」を押しながらドラッグすると、マップやチップをスライドさせられます！
-　便利ですよ。
-　（この操作は入力済みイベントコマンド欄やタイル設定時でも有効です）
+- Segure o espaço ou clique do meio enquanto arrasta para mover o mapa. (Janela principal e Janela de Mapchip)
+　(Funciona também na área de eventos de comandos e na configuração de Tileset.)
 
-・「メインウィンドウ」上で、
-　- 「Ctrl＋マウスホイール」でマップを拡大縮小できます。
-　- 「Ctrl＋右クリックドラッグ」で3レイヤー分を「コピー」できます。
-　 → そのまま「Ctrl＋左クリック」で3レイヤー分丸ごと「貼り付け」できます。
+Na janela principal:
+ - Ctrl+rolagem = Mude o zoom do mapa.
+ - Ctrl+clique direito+arrasta = Copiar 3 camadas juntas.
+ - Ctrl+clique esquerdo = Colar 3 camadas juntas.
 ---
 TITLE:
-マップ作成 ｼｮｰﾄｶｯﾄｷｰ
+Editando o Mapa (Atalhos de Teclas)
 COMMENT:
-【マップ作成時のショートカットキーを覚えよう！】
+Memorize os atalhos! — Wolfarl
 
-- 1～4キー → 選んだ番号のレイヤーに切り替え
+- Teclas númericas de 1 até 4 → Alternar camadas.
 
-[以下はどれもマップチップ編集時のみ有効]
-- [右クリック]2回 → レイヤーを1つ切り替え
-- Q → 鉛筆ツール
-- W → 塗りつぶしツール
-- E → 四角塗りつぶしツール
-- Xキー → 選んでいるマスを透明化（消しゴム）
-- Ctrl＋Z → マップ編集を一つ前に戻す（アンドゥ）
+(Durante a criação de mapa)
+- Clique direita 2x → troca a próxima camada.
+- Q → Ferramenta de pincel.
+- W → Ferramenta de balde.
+- E → Ferramenta de retângulo.
+- X → Apagador (Azulejo transparente).
+- Ctrl＋Z → Desfazer (Restaura a última edição).
 ---
 TITLE:
-ゲーム開始位置の設定
+Definir Posição Inicial de Jogo
 COMMENT:
-【主人公がどこからスタートするかを決めよう！】
+Decida a posição do lider quando iniciar o jogo! — Wolfarl
 
-1. ゲーム開始直後に主人公が立っている場所は「ゲーム開始位置」で決まります。
+1. Selecione a camada de evento, clique com botão direita para abrir o menu de contexto e depois escolha "Colocar o Ponto Inicial".
 
-2. 「ゲーム開始位置」を設定するときは、まず開始したいマップを開いて、レイヤーを「Ev」に切り替えましょう。
-
-3. 主人公を立たせたい場所で[右クリック]し、右クリックメニューの中にある「ゲーム開始位置に設定」を選べばOKです！
-　これで、ゲーム開始時にその場所から始まるようになります。
+2. O "Colocar o Ponto Inicial", define onde o líder começará ao iniciar o jogo.
+   Portanto, pense em qual mapa é apropriado para usar.
 ---
 TITLE:
-テストプレイをしよう
+Testando o Jogo
 COMMENT:
-【作ったらすぐ試す！ これが上達のコツです！】
+Teste enquanto produz! — Wolfarl
 
-1. マップやイベントを作ったら、なるべく早めにテストプレイしてみましょう。
-　最後にまとめて確認するより、少し作ってすぐ試すほうが、どこで問題が起きたのか分かりやすいです！
+1. Ao testar o jogo, pode rapidamente checar os mapas e eventos criados.
+　 Dessa forma, pode encontrar erros mais rápidos, em vez de checar tudo de uma vez!
 
-2. テストプレイは、メインウィンドウ右端の[緑の矢印]アイコンで実行できます。
-　また、メインウィンドウなどで「Ctrl+T」を押しても開始できます。
-　ウィンドウによっては「F9」でもテストプレイ可能です。
+2. Para testar o jogo, clique no ícone (Flecha verde) na janela principal.
+　 Ou pode fazer (Ctrl+T).
+　 Em janelas específicas, se utiliza F9.
 ---
 TITLE:
-テスト中の修正反映
+Aplicar correção durante o teste.
 COMMENT:
-【ゲームを起動したままだと、エディットした内容が自動では反映されない！】
+Alterações não aparecerão durante o teste! — Wolfarl
 
-　[ゲームをテストプレイしながら]エディットしている場合、エディター内で変更しただけではゲーム内には自動で反映されません。
-　エディットした内容をゲーム内で反映したい場合は、ゲーム内で以下を行いましょう。
+　Quando editar com jogo aberto, as alterações feitas não são refletidas automaticamente.
+　Opções para atualizar o jogo:
 
-- まずはゲーム側で「F12」でリセット
-　→ 通常はこれでOKです。
+- F12: Resetar o jogo
+　→ Atualiza com as alterações feitas, sendo a opção mais segura.
 
-- ゲーム側で「F11」（その場リロード）
-　→ マップ移動せずとも[マップ]、[コモンイベント]、[ユーザデータベース]、[タイル設定]などの反映が可能です。
-　　ただし[可変DBはそのまま]です。
-　　また、[処理中のイベントは中断]されます。
+- F11: Atualizar durante o jogo
+　→ Atualiza os valores de Mapa, Eventos comuns, UserDatabase e configuração de Tiles.
+　　- Variable Database não é atualizado.
+　　- Causa interrupção de eventos.
 
-- ゲーム基本設定で[画面サイズ]の変更などをした場合
-　→ 「ゲームのウィンドウを閉じて」からテストプレイし直す必要があります。
+- Se alterado o Tamanho da Tela:
+　→ Feche a janela de Jogo e abra de novo.
 
-- 変更したのが[マップだけ]の場合
-　→ この場合は[場所移動]でマップを切り替えるだけでも最新のマップになります。
+- Se o mapa foi alterado:
+　→ Troque de mapa e entre de novo.
 ---
 TITLE:
-イベントの設置
+Configurar Evento
 COMMENT:
-【次はイベント設置！ イベントは「Ev」レイヤーで置きます！】
+Crie um evento com a camada de evento! — Wolfarl
 
-1. イベントを置きたいときは、まずレイヤーを「Ev」に切り替えましょう。
+1. Para criar um evento, troque para a camada de evento (Ícone de "Ev").
 
-2. 何もない場所で[ダブルクリック]すると、その場所に新しいイベントを置けます。
-　（[右クリック]→「イベント作成/編集」でも可）
-　「話す人」「調べるもの」「宝箱」「場所移動」など、ゲーム中の反応の多くはイベントで作ります！
+2. Em espaços vazios, faça clique duplo para criar um novo evento.
+　(Ou faça clique direito → "Criar/Editar Evento").
+　Crie eventos para vários propósitos, como interagir com NPC, investigar objetos, baú, troca de lugar e outros!
 
-3. すでに置かれたイベントを開きたいときも、Evレイヤーでイベントを[ダブルクリック]すればOKです！
+3. Faça clique duplo no evento para editar!
 ---
 TITLE:
-イベントコマンドって？
+O que são Comandos de Eventos?
 COMMENT:
-【ウディタはすべてがイベントコマンドで動く！】
+Opere completamente o Woditor com Comandos de Eventos! — Wolfarl
 
-　ウディタでは、文章を表示するのも、音を鳴らすのも、場所移動するのも、変数を変えるのも、基本的にはすべて「イベントコマンド」で行います！
-　つまりイベントコマンドは、ゲームを作るための「命令の部品」なんですね。
+　Com Comandos de Eventos, pode fazer várias coisas fundamentais como: mostrar texto, reproduzir som, mudar variável, transferir de mapa e entre outros.
+　Em outras palavras, comandos de eventos são como peças de construir que vão criar o seu jogo.
 
-　最初はたくさんあって難しそうに見えるかもしれませんが、全部をいきなり覚える必要はありません。
-　まずはよく使うものから少しずつ覚えていけば大丈夫です！
+　Existem vários comandos, o que pode ser intimidador, mas você não precisa descobrir tudo agora.
+　Em vez disso, tente aprender aos poucos!
 
-　このガイドでは、初心者の方でもよく使う[文章の表示][選択肢][変数操作][条件(数値)][ピクチャ][サウンド][場所移動][コモンイベント]コマンドについて紹介します。
+　Os próximos guias, vamos explicar alguns comandos.
 ---
 TITLE:
-[文章の表示]コマンド
+Guia de Comando - Mostrar Texto
 COMMENT:
-【いちばん最初に試すならこれ！】
+Vamos ver o nosso primeiro comando! — Wolfarl
 
-1. イベントを作ったら、まず中に[文章の表示]を1つ入れてみましょう。
-　これがいちばん簡単で、「イベントがちゃんと動いた！」と確認しやすいコマンドです。
+1. Criado um evento, vamos mostrar um texto como teste.
+　 É um comando simples, perfeito para checar se o evento é funcional!
 
-2. マップイベント、またはコモンイベントのウィンドウ内にある[■ イベントコマンド入力ウィンドウ表示 ■]をクリックして「イベントコマンド入力」欄を開きます。
+2. Com a Janela de Editor de Evento aberto, aperte o botão "■ Janela de Inserir Comandos ■".
 
-3. 「イベントコマンド入力」ウィンドウの左側から[文章の表示]を選びます（たぶん初期選択されています）。
-　文章として「こんにちは！」とだけ書いて[文章入力]ボタンを押すと、そのイベントを調べたときに文章が表示されます。
+3. Clique no comando "Mostrar texto" à esquerda na lista de comando (Talvez já esteja selecionado).
+　 No campo vazio, escreva "Bom dia!", depois clique "Inserir". Este evento vai exibir o texto ao interagir.
 
-4. マップ/コモンイベントウィンドウ側に「セーブ」または「更新」ボタンがあるので、それを押してセーブします（以後はセーブについて説明しません）。
+4. Agora clique "Salvar" ou "Atualizar". Isso vai salvar as alterações feito no evento.
+  (A partir daqui, o guia não mencionará a função de salvar. O botão "Atualizar" está na Janela de Editor de Eventos Comuns).
 
-5. 最初の練習では、「村人に話しかける」「看板を読む」「宝箱を調べる前に一言出す」みたいなイベントを作ると分かりやすいですよ。
+5. Testando bastante, o comando será útil em interações de NPC, objetos, narração e entre outros.
 ---
 TITLE:
-[選択肢]コマンド
+Guia de Comando - Mostrar Escolha
 COMMENT:
-【プレイヤーに「どれを選ぶ？」と聞けるコマンドです！】
+O comando para criar escolhas ao jogador! — Wolfarl
 
-1. [選択肢]コマンドを使うと、プレイヤーに複数の選択肢を表示して、どれを選んだかで処理を分けることができます。
+1. Com Mostrar Escolha, permitirá diferentes acontecimentos dependendo da escolha do jogador.
 
-2. たとえば、
-　- 「はい」
-　- 「いいえ」
-　の2つを出して、
-　「はい」なら先に進む、
-　「いいえ」なら会話を終える、
-　といったイベントが作れます。
+2. Como exemplo, digamos que um evento mostre…
+　- "Sim"
+　- "Não"
+　 O "Sim" pode avançar a interação, enquanto "Não" pode terminá-la.
 
-3. お店に入るかどうか、宝箱を本当に開けるか、依頼を受けるかどうか、など、RPGらしいやりとりにとても便利です！
+3. Você pode também, habilitar escolha das setas esquerda, direita ou quando cancelar!
 
-4. 最初は2択から試してみるのがおすすめです。
-　選択肢の結果で文章を変えるだけでも、ゲームらしさがぐっと増しますよ。
+4. Útil para abrir loja, abrir um baú, aceitar missões e outros!
+   Um simples fato da mensagem alterar dependendo das escolhas, já melhora bastante a interação do jogo.
 ---
 TITLE:
-[変数操作]コマンド
+Guia de Comando - Definir Variável
 COMMENT:
-【変数は「ゲームの状態を覚えておく箱」です！】
+Memorize o estado do jogo com variáveis! — Wolfarl
 
-1. 変数は、数値を入れておける箱のようなものです。
-　たとえば「宝箱を開けたフラグ」や「何かを行った数」などを記録したいときに使います。
-　変数の初期値は「0」です。
+1. Variáveis são como caixa onde armazenamos um valor.
+　 Por exemplo, pode salvar o valor de quantas vezes interagimos com algo ou se um baú já foi aberto.
+　 O valor padrão da variável é sempre 0.
 
-2. 最初のうちは「変数に1を入れる」「変数に1足す」くらいが分かれば十分です！
+2. Resumido, o que você precisa aprender é definir uma variável para 1 e fazer uma audição!
 
-3. たとえばある変数に、（最初は0で）「ボタンを押したら1」のように入れておけば、「何かが起きたあとかどうか」を判定する材料にできます。
+3. Por exemplos, deixe uma variável no 0, em seguida, aumente para 1 quando um botão é pressionada.
+   E depois, pode utilizar a variável para checar se algo já ocorreu.
 ---
 TITLE:
-[条件(数値)]コマンド
+Guia de Comando - Condição (Número)
 COMMENT:
-【条件分岐で「場合によって処理を変える」！】
+Mude os processos conforme a condição! — Wolfarl
 
-1. [条件(数値)]は、
-　「もし変数の値が○○だったらこの処理」
-　「そうでなければ別の処理」
-　という分け方をしたいときに使います。
+1. Com condição pode:
+　- Executar um valor especificado
+　- Executar um valor diferente
+　 Pode usar várias condições se necessários.
 
-2. たとえば、
-　- まだ宝箱を開けていない → アイテムを入手
-　- もう開けたあと → 「空っぽだ」と表示
-　のような処理を作るときに便利です。
+2. Exemplos:
+　- Se o baú não foi aberto → Contém item.
+　- Se o baú foi aberto → Mostre-a vazio.
+　Existem várias maneiras de utilizá-lo.
 
-3. [変数操作]と組み合わせるととても強力です。
-　たとえば「変数が0なら初回会話、1以上なら2回目以降の会話」といったイベントも作れます！
-　会話の変化や一度きりのイベントには欠かせないコマンドですよ。
+3. Pode ser poderoso quando combinado com Definir Variável.
+　Exemplo, um evento pode mostrar uma mensagem diferente dependendo do valor da variável!
+　Ótimo comando para alterar de interação e executar cenas.
 ---
 TITLE:
-[ピクチャ]コマンド
+Guia de Comando - Imagem
 COMMENT:
-【画像を画面に表示したいときはこれ！】
+Exiba imagem na tela! — Wolfarl
 
-1. [ピクチャ]コマンドは、画像を画面の好きな位置に表示したり、動かしたり、消したりできるコマンドです。
+1. Com comando imagem, você pode exibir, mover e deletar uma imagem na tela.
 
-2. たとえば、
-　- 顔グラフィックの代わりに絵を出す
-　- イベント絵や一枚絵を表示する
-　といったときに使えます。
-　さらに慣れてくると、自作メニューを作ることもできます！
+2. Formas de usar:
+　- Mostrar uma imagem em vez de um retrato.
+　- Exibir uma ilustração durante uma cena.
+　Ficando bom o bastante, pode fazer seu próprio menu!
 
-3. 最初のうちは難しく見えるかもしれませんが、まずは
-　「画像を1枚表示する」
-　「しばらく待って消す」
-　くらいから試せば十分です！
+3. No começo pode parecer difícil, mas o que precisa é:
+　  - Exibir 1 imagem
+　  - Algum tempo depois, excluia a seguir
+　Isso é o suficiente para entender!
 
-※慣れてくると、ウディタでRPG以外のものを作るときにもとても重要なコマンドになってきます。
-　自由な画面作りをしたくなったら、ぜひ仲良くなっておきたいコマンドですね。
+  Assim que ficar bom, o comando será essencial para criar jogos que não seja RPG.
+　Essencialmente, é um comando perfeito para criar suas próprias telas.
 ---
 TITLE:
-[サウンド]コマンド
+Guia de Comando - Som
 COMMENT:
-【音を鳴らすと、一気にゲームらしくなります！】
+Reproduza um som e deixe seu jogo mais vivo! — Wolfarl
 
-1. [サウンド]コマンドでは、BGM・BGS・効果音などを再生できます。
-　たとえば、
-　- 会話の前後でBGMを変える
-　- 宝箱を開けたときに効果音を鳴らす
-　- 決定時に「ピッ」と鳴らす
-　といった演出が簡単に作れます。
+1. Reproduza efeitos, BGM e BGS, com comando de som.
+　Exemplos:
+　- Altere o BGM depois de uma conversa.
+　- Toque um efeito de som ao abrir um baú.
+　- Um "Beep" durante uma ação.
 
-2. 最初の練習では、宝箱や扉に効果音を付けてみるのがおすすめです。
-　絵や文字だけだったイベントが、ぐっと気持ちよくなりますよ！
+2. Como prática, tente reproduzir um som ao abrir um baú.
+　Eventos que eram apenas texto e imagem, agora ficam mais melhor!
 
-※ちなみに、あまり聞き慣れない「BGS」とは「背景音」のことです！
-　BGSはBGM同様、自動で音声がループしますが、
-　- [MIDI形式が再生できない（OGG、MP3、WAV音のみ）]
-　- [何チャンネルでも同時再生できる]
-　のが特徴です。
-　通常は「風の音」や「滝の音」などを再生するのに使われることが多いです。
+Atenção: BGS é o som de fundo!
+　BGS é similar ao BGM, isso é, os sons fazem loop automaticamente.
+  Porém, tem duas diferenças:
+ - Reproduz arquivos OGG, MP3 e WAV, exceto MIDI.
+ - Reproduz vários canais simultâneos.
+　Mais comum para reproduzir som de ventos e som de cachoeira.
+
 ---
 TITLE:
-[場所移動]コマンド
+Guia de Comando - Transferir
 COMMENT:
-【別のマップに移動させたいときはこれ！】
+Aprenda a transferir para outro mapa! — Wolfarl
 
-1. [場所移動]は、主人公を別のマップへ移動させるコマンドです。
-　町の入口から家の中へ入る、ダンジョンの次の階へ行く、という処理もこれで作れます！
+1. O comando "Transferir", pode mover o líder para outro mapa.
+　Útil para quando entrar em uma casa, ir para próximo andar e outros.
 
-2. よくある作り方は、移動したい場所にイベントを置いて、そのイベントの中で[場所移動]を実行する方法です。
-　扉、階段、ワープポイントなどにぴったりですね。
+2. Para transferir, defina um evento, onde o jogador ao interagir, executará o comando.
+　 Lugares como portão, escada e ponto de teleporte são perfeitos.
 
-3. 移動先のマップと座標を指定する必要があるので、先に移動先マップが作られていると作業しやすいです。
-　まず行き先のマップを作っておいてから設定すると迷いにくいですよ。
+3. É necessário especificar a posição e o mapa para transferir, por isso crie o mapa para transferência primeiro, assim será menos confuso durante a configuração.
 ---
 TITLE:
-[コモンイベント]コマンド
+Guia de Comando - Eventos Comuns
 COMMENT:
-【[コモンイベント]コマンドで共通処理を呼び出し！】
+Chame um processo compartilhado com comando "Eventos Comuns"! — Wolfarl
 
-1. コモンイベントは、いろんな場所から呼び出せる「共通の処理」です。
-　それを呼び出すのが[コモンイベント]コマンドです。
+1. Eventos comuns é um processo compartilhado que pode ser chamado de vários lugares.
+ 　Comando “Eventos Comuns” permite chamá-lo.
 
-2. たとえば、「アイテムやお金の増減処理」「メニューを開く処理」などは、[基本システム]ではコモンイベントで処理されています。
+2. Por exemplo, o Sistema Base é processado pelos eventos comuns (Processo de dinheiro, audição e subtração de itens, abrir menus, etc.)
 
-3. [基本システム]を使うなら、最初のうちは「アイテムの増減」や「お金の増減」処理をさせたりするのに、この[コモンイベント]コマンドを使うことが多いでしょう。
+3. Para utilizar o Sistema Base. se usa bastante o comando.
 ---
 TITLE:
-イベントページって？
+Como usar página de evento?
 COMMENT:
-【マップイベントの中には「ページ」機能があります！】
+Explicação da função página de evento! — Wolfarl
 
-1. マップイベントには複数の「ページ」を作ることができます。
-　イベントの「起動条件」を設定することで、「変数」の値に応じて、同じイベント内でもページを切り替えたりできるのです！
+1. Em eventos de mapa, é possível criar páginas.
+　 Utilizando condições, é possível trocar as páginas dependendo do valor da variável.
 
-2. たとえば、宝箱なら
-　- 1ページ目：まだ開けていない状態（条件：Self0 が 0 と同じ）
-　- 2ページ目：開けたあとの空っぽ状態（条件：Self0 が 1 と同じ）
-　のように分けてページを作ることができます。
+2. Exemplo, ao interagir um baú pode dividir as páginas assim:
+　- 1° Página: Não aberto (Condição: Self0 = 0)
+　- 2° Página: Aberto (Condição: Self0 = 1)
 
-3. ただし、イベントページは「番号の大きいページ」ほど優先されますのでご注意を！
+3. Fique atento! A página de evento com número maior, tomam prioridade!
 ---
 TITLE:
-宝箱イベントを作ろう
+Criando um evento de baú
 COMMENT:
-【宝箱はイベント作りの基本がたくさん詰まっています！】
+Uma criação de evento simples! — Wolfarl
 
-1. 宝箱を作るには、まず「Ev」レイヤーで宝箱を置きたい場所にイベントを作成します。
-　見た目を宝箱っぽくしたいときは、[イベントの画像]を宝箱に設定しましょう。
-　（サンプルデータなら「タイルセット」内に宝箱の画像があるはずです！）
+1. Crie um evento para onde ficará o baú.
+　 Para adicionar um sprite, clique na caixa cinza à esquerda.
+　 (Selecione a imagem de baú no "Tileset"!)
 
-2. 1ページ目には、
-　- [文章の表示]
-　- アイテム入手処理（[基本システム]なら[コモンイベント]コマンド）
-　- [変数操作]で開けたフラグをオン（たとえば Self0 = 1）
-　などを入れて、「開けた」と分かる状態を記録しておきます。
+2. Na 1° página:
+　- Mostre uma mensagem "Encontrou [Item]!"
+　- Dê um item ao jogador (Faça pelo comando Eventos Comuns [Chame o evento "Change Items"]
+　- Defina o valor de self0 = 1, para marcar o baú como aberto
 
-3. そのあと2ページ目を作って、「もう開けたあと」のページにします。
-　「開いた宝箱の画像」を設定して、起動条件は「Self0 が 1 と同じ」などにするとよいでしょう。
-　2ページ目には「空っぽだ。」などの文章だけを入れておくと分かりやすいですよ。
+3. Agora crie a 2° página para quando o baú foi aberto.
+    - Altere o sprite para um baú aberto
+　- Configure a condição do evento para executar quando self0 = 1
+　- Mostre uma mensagem "Está vazio" ao interagir.
 
-4. つまり宝箱は、
-　- 文章の表示
-　- アイテムを増やす処理
-　- 開封済みかどうかの記録
-　- イベントページの切り替え
-　をまとめて練習できる、とても良い題材なんです！
-　落ちているアイテムなども、同じ方法で作れるでしょう。
+4. Com evento de baú, você vai entender como:
+　- Mostrar texto;
+　- Dar item;
+　- Mudar variável para marcar o estado do báu;
+　- Trocar página de evento.
+　 Este método funcionar também em itens soltos no chão.
 ---
 TITLE:
-起動条件[自動実行]
+Tipo de Execução - Automático
 COMMENT:
-【マップに入ったら勝手に動く[自動実行]イベント！】
+Execução de evento que ativa sozinho ao entrar num mapa! — Wolfarl
 
-1. イベントの起動条件を[自動実行]にすると、そのイベントは条件を満たした瞬間に自動で実行されます。
-　プレイヤーが話しかけなくても始まるイベント、と思えば分かりやすいです！
+1. Eventos automáticos vão executar sozinho, quando as condições são satisfeitas.
+　 Sendo um evento que inicia sem precisa da interação do jogador!
 
-2. たとえば、
-　- ゲーム開始直後のオープニング
-　- マップに入った瞬間の会話
-　- 条件を満たしたときに強制的に発生するイベント
-　などに向いています。
+2. Esses eventos podem ser útil em...
+　- Abertura assim que iniciar o jogo;
+　- Iniciar uma interação assim que entrar no mapa;
+　- Iniciar um evento assim que as condições são satisfeitas;
 
-3. ただし、[自動実行]イベントは実行中、主人公の移動や他のイベント起動などができなくなってしまいます。
-　そのため、終わったあとにちゃんと[自動実行]が止まるようにしておかないと、ずっと同じ処理を繰り返してしまうことがあります。
+3. Porém, eventos automáticos ativos não permitirão a execução de outros eventos e a movimentação do líder.
+　 Se não for utilizado corretamente, um evento automático pode processar várias vezes o mesmo comando.
 
-4. 最初は
-　「文章を表示する」→「変数やセルフ変数を変える」→「[自動実行]でない2ページ目に切り替わって、もう起動しなくなる」
-　のような、「1回動いたら終わる[自動実行]イベント」を作ってみると分かりやすいですよ。
+4. Como prática, tente criar um evento a seguir:
+   Quando o evento ativar:
+　- Mostrar um texto
+　- Mudar uma self variável
+　- Troque para a 2° página que não seja "Automático".
+　 Essencialmente, faça que um evento automático apenas ative uma vez.
 
-　※[自動実行]イベントは、[決定キー]イベントや[プレイヤー/イベント接触]イベントが実行されている間は起動しません！　その逆も同様です。次の[並列実行]イベントと違い、これらは同時に1つしか実行されないのです。
+　Lembre-se um evento automático não vai deixar eventos com outros tipos de execução iniciar!
+  A exceção é o Processo Paralelo, que vamos ver a seguir.
 ---
 TITLE:
-起動条件[並列実行]
+Tipo de Execução - Processo Paralelo
 COMMENT:
-【[並列実行]イベントは裏で動き続けます！】
+Evento que executa no fundo! — Wolfarl
 
-1. 起動条件を[並列実行]にすると、そのイベントはゲームの進行と並行して動き続けます。[並列実行]イベントは何個あっても同時に起動します！
+1. A condição processo paralelo, permite um evento avançar em paralelo ao jogo. Assim, poder fazer vários eventos ficarem ativo!
 
-2. プレイヤーが歩いている間も、他のイベント実行中も、裏で処理を続けられるのが特徴です。たとえば、
-　- 一定時間ごとの処理
-　- キー入力の監視 (メニューのキー受付待ちにも使われます！)
-　- 常に何かを表示・更新する処理
-　などに向いています。
+2. Os eventos paralelos continuam executando, mesmo se o jogador movimenta e outros eventos está em execução. Podendo ser utilizados:
+　- Processar em intervalos regulares.
+　- Monitorar aperto de teclas (Utilizado quando o menu espera por aperto!)
+　- Exibir algo constantemente e atualizar variáveis.
 
-3. ただし、[並列実行]は便利なぶん、作り方によっては負荷が高くなったり、知らない間に処理が走っていて混乱の元になることもあります。最初のうちは、必要なときだけ使うくらいでOKです！
+3. Contundo, excesso de eventos paralelos pode causar lentidão se utilizado incorretamente. Por isso apenas utilize quando necessário!
 
-4. [並列実行]イベントを作るときは、ウェイトを入れたり、条件をしっかり付けたりして、動きっぱなしになりすぎないように意識すると安定しやすいですよ。
+4. Quando criar um evento paralelo, adicione condições apropriados ou frames de espera, para que o evento não continue executando e seja estável.
 
-※ちなみに、[並列実行]イベントは条件を満たさなくなったあとにウェイトなどが入ると、イベント途中であっても即座に処理が終了します。
-　起動条件を満たさなくなるような[変数操作]を行うときは気をつけましょう。
+  Se as condições do evento paralelo não forem satisfeitas, o evento terminará assim que chegar uma espera ou ponto similar, ainda durante o processo.
+　Preste atenção ao usar "Definir Variável" quando alterar uma variável, pois pode interromper um evento se não utilizado corretamente.
 ---
 TITLE:
-変数呼び出し値って？
+O que são Referência de Variáveis?
 COMMENT:
-【数値欄に2000000など入れると変数読み込みになる！】
+Leia variáveis de outros lugares! — Wolfarl
 
-1. ウディタでは、一部の「数値を入れる欄」にそのまま数字を書く代わりに、「変数呼び出し値」という特別な値を書くことで、変数の中身を使うことができます！
+1. Em Woditor, ao colocar um valor específico no campo onde colocamos um número inteiro, podemos acessar variáveis de outros locais!
 
-2. たとえば固定で「5」を入れるのではなく、「変数X番の値」を使って処理したいときに便利です。
-　具体例として、数値欄に「2000000」と入れると、200万でなく[通常変数0番]の値を自動で読み込んでくれるのです！
-　これを使うと、イベント作成の自由度が一気に上がります。
+2. Pode ser útil, caso queira usar uma variável em vez de um número fixo.
+　Por exemplo, se colocar um valor de 2000000 no campo, vai referenciar as variáveis normais 0, em vez do valor em si.
+　Caso não queira referenciar, cheque a caixa “Número real”.
 
-【！】ちなみに、[数値欄]上で[右クリック]すると「変数呼び出し値」の見本をリストから選択できます！　すごく便利なので、[右クリック]お忘れなく！
+  Dica: Faça clique direito em campos onde colocamos número ou cadeia, para abrir uma lista de referências de variáveis!
 
-3. 主なコマンド入力欄ではプルダウンメニューでも[変数]を選べるので、この技を知らなくても問題ないのですが、[ピクチャ]コマンドで変数を入れたい場合などには必要になってきます。
-　慣れてくると、「[場所移動]先として記憶した位置に飛ぶ」「[ピクチャ]表示位置を変数で指定」など、いろんな応用ができるようになりますよ。
+3. Como pode escolher a variável com o menu contextual nos campos, não há problema em saber disso. Contundo, pode ser útil referenciar em comando Imagem.
+　 Há várias utilidades, como especificar a posição de imagem com variável e pular num local salvo com "Transferir".
 ---
 TITLE:
-特殊文字って？
+O que são caracteres especiais?
 COMMENT:
-【文章の表示や文字列ピクチャで\f[?]などが使える！】
+Caracteres como \f[?] pode ser útil em imagem de cadeias e texto! — Wolfarl
 
-1. ウディタでは、[文章の表示]や「文字列ピクチャ」などで、特別な書き方をすることで文字の見た目や内容を変えられます。
-　これが「特殊文字」です！
+1. Em Woditor, é possível alterar a propriedade das fontes, isso pode ser útil em exibir texto e imagem de cadeia.
+　 Este são os caracteres especiais!
 
-2. たとえば、
-　- \f[サイズの数値] → フォントサイズ変更
-　- \c[色番号] → フォント色変更
-　　※ [文字色]はシステムDBのタイプ12に入力する必要があります。
-　- [変数(\v[12]や\cself[0])]や[システム文字列(\sysS[0])] → 文章中に値を表示する代入特殊文字
-　- [文字表示制御]特殊文字 → \m[10]などで次の文字の位置を変える
-　などが使えます。
+2. Exemplos:
+　- \f[10] → Altera o tamanho da fonte
+　- \c[5] → Altera a cor da fonte
+　　(Ler as cores definidas no SystemDatabase Tipo 12)
+　- \v[12], cself[0] e \sysS[0] → Exibe o valor de variável no texto.
+　- \m[10] → Altera a posição da próxima fonte
 
-【！】ちなみに、[文字列欄]上で[右クリック]すると「特殊文字」の見本をリストから選択できます！　覚えておきましょう！
+   Dica: Faça clique direito em campos onde colocamos número ou cadeia, para abrir uma lista de referências de variáveis!
 
-3. これを使うと、ただ文章を出すだけでなく、見やすく整えたり、変数の値を文章中に表示したりできるようになります。
+3. Caracteres especiais pode fazer mais que mostrar texto. Podem deixar o texto mais claro ou mostrar valores de variáveis.
 
-4. 最初は全部覚えなくても大丈夫です！
-　まずは「文字の大きさも変えられる」「文章の中に変数も出せる」くらいを知っておくだけでも、かなり役立ちますよ。
+4. Não se preocupe em memorizar todas elas!
+　 Poder alterar tamanho da fonte e exibir variável, já são o suficiente!
 ---
 TITLE:
-イベント作成裏技 F12
+Truques de criação de eventos - F12
 COMMENT:
-【イベント作成時のF12、便利なんです！】
+Conveniente durante edição de eventos! — Wolfarl
 
-　実はマップイベントやコモンイベントウィンドウで使える、便利な裏技があります。それが[F12]キー！
+　A tecla F12 pode usado em Eventos de mapa e Eventos comuns.
 　
-　- [イベント挿入]コマンドを選んで[F12] → その呼び出し先コモンイベントを一瞬で開くことができる！
+　- Ao apertar F12 em comando "Chamar Eventos"... → vai até o evento comum chamado!
 　
-　-「DB操作」コマンドをクリックで選んで「F12」 → 「DB内容」のそのタイプ、データ位置を一瞬で開くことができる！
+　- Ao apertar F12 em comando "Gerenciar DB"... → vai até o tipo de dados correspondente!
 
-　こういった技を覚えて、作業をスピードアップさせていきましょう！
+  Memorizando o atalho, pode acelerar o desenvolvimento!
 ---
 TITLE:
-1フレーム中のEv実行順
+Ordem de evento durante o frame 1
 COMMENT:
-【1フレーム内のイベントの実行順、実は……】
-　ゲーム内のすべての処理は「フレーム」単位で行われます。1フレームは約0.0166秒(1/60秒)ですがそれは今はどうでもいい話！
+Fique esperto! Há uma ordem de execução de eventos! — Wolfarl
+
+　Todo processo do jogo é feito a cada frames. (1 frame = 0,01661 segundos!)
 　
-　ウディタには色んな起動条件のイベントがありますが、それらは実は1フレーム中に、以下の順番で動作しています。
+　Como o Woditor tem vários tipos de execução de eventos, sua ordem serão diferentes!
 
- [並列マップイベント処理]　→　[接触/自動マップイベント処理]
-　→ [自動コモンイベント処理]　→　[並列コモンイベント処理]
-　→ (もし自動や決定キー/接触イベント実行中でなければ)
-　　 主人公の移動処理＆[決定キー/接触イベント]の起動判定
-　→　1フレーム分の処理完了
+  1° - Evento de Mapa paralelo
+  2° - Evento de Mapa Automático/Tocar jogador/Tocar evento
+　3° - Eventos comuns automáticos　
+  4° - Eventos comuns paralelos
+	(Se nenhum evento Automático/Tocar jogador/Tocar evento, estiver em processo)
+　5° - Movimento do líder & cheque de execução de Apertar Enter, Tocar jogador e Tocar evento.
+　6° - Completa o frame 1.
 
-　同じフレーム中の処理タイミングはこの順番になっているので、処理が次のフレームに持ち越されてしまう場合があります。
-　「1フレームだけ見た目が変になる」みたいなことも起きるわけです！
+　Devido a ordem de processo, alguns deles são feitos no próximo frame.
+　Como resultado, a tela pode parecer errado por 1 frame.
 
-　よほどシビアな処理をしていないと困らないことではありますが、イベントの処理順で困ったときに、いつかまたこのページを思い出してくれることを祈っています！
+　Se esqueceu ou tendo dificuldade sobre o funcionamento dos eventos, pode revisar essa página depois!
 ---
 TITLE:
-タイルセットの設定
+Configurar Tileset
 COMMENT:
-【[タイルセット設定]はマップチップの見た目や通行設定を決める場所！】
+Decida as passagens e o gráfico do mapchip! — Wolfarl
 
-1. [タイルセット設定]では、マップで使う[チップ画像]や、その[通行設定]などを決められます。
-　メインウィンドウ上の「表示」→[タイルセットエディタ]を選ぶか、「緑と水のタイルセットっぽいアイコン」をクリックで開けます。
+1. Com configuração de Tileset, pode definir a passagem e a imagem de azulejo para o mapa.
+　Abra ao fazer "Visualizar" → "Configuração de Tileset" no menu superior, ou no ícone verde e azul.
 
-2. [タイルセット設定]では、たとえば
-　- この床は通れる・この壁は通れない
-　- このタイルは常にキャラクターの上に表示される（★チップ）
-　といった設定ができます。
+2. Com configuração de tileset, você pode...
+　- Definir se o azulejo é passável ou impassável
+　- Se o azulejo fica acima do personagem (★).
 
-3. マップで「見た目は壁なのに通れる」「床っぽいのに通れない」といったときは、[タイルセット設定]を見直すと原因が見つかることがあります。
+3. Tenha certeza que configurou o Tileset corretamente, se não, um chão se comportará como uma parede e uma parede como um chão!
 
-4. 最初のうちは、まず既存の[タイルセット設定]をそのまま使ってみて、必要になったら少しずつ設定を変えていくのがおすすめです！
+4. Como recomendação, utilize uma configuração de tileset pré-definida e depois faça ajuste ao longo do caminho.
 ---
 TITLE:
-データベースの設定
+Definir Database
 COMMENT:
-【[データベース]ではゲームに使うデータをまとめて管理！】
+Gerencie todos os dados do jogo em um só lugar! — Wolfarl
 
-1. [データベース]では、キャラやアイテムや技能など、ゲームに必要なデータをまとめて管理できます。
+1. Com Database, pode gerenciar dados importantes como personagem, item, habilidades e outros.
 
-2. ウディタには
+2. No Woditor, há 3 tipos de database:
 
-　- ユーザデータベース
-　 → 敵の基本パラメータや技の効果などの[固定値]を入力しておく
-　- 可変データベース
-　 → キャラのレベルやHP、戦闘中の敵味方のパラメータ、今持っているアイテムなどの[ゲーム中に変化する値]を扱う
-　- システムデータベース
-　 → [顔グラフィック]や[文字色]、[トランジション画像（画面切り替わりエフェクト）]の設定をする
+　- User Database (Dados Estático)
+　 → Valores fixos que não são manipuláveis durante o jogo. (Nome, descrições, habilidades, etc)
 
-　の3つのデータベースがあり、目的に応じて使い分けます。
+　- Variable Database (Dados Dinâmico)
+　 → Valores que podem ser manipulados durante o jogo (HP, parâmetros de batalha, estado dos aliados, etc)
 
-3. 最初は難しそうに見えますが、
-　「数値や名前をまとめて入れておける表みたいなもの」
-　と思えばだいたい大丈夫です！
+　- System Database (Dados Centrais)
+　 → Dados que podem ser configurado e parcialmente manipuláveis. (Retratos, cores de fontes, efeitos de sons e etc)
 
-4. [基本システム]を使う場合は、主人公やアイテムや技能などの設定にもデータベースがたくさん使われています。
-　自作システム作りには必須ですし、慣れてくるとゲーム全体の整理がとてもやりやすくなりますよ。
+　 Utilize os 3 Databases por propósito específicos.
+
+3. Se ainda não compreendeu, pense um database como tabelas para guardar valores, nomes e outras informações juntas!
+
+4. Se utiliza o Sistema Base, a configuração de líder, item, habilidades e outros são feitos no database.
+　 Saber utilizar e organizar um database, será essencial na criação do seu próprio sistema.
 ---
 TITLE:
-ゲーム基本設定とは？
+Configuração Básica de Jogo
 COMMENT:
-【ゲーム全体の基本ルールを決める場所です！】
+Defina as regras básicas do seu jogo! — Wolfarl
 
-1. [ゲーム基本設定]では、ゲーム画面サイズや主人公画像、文字の表示方法など、ゲーム全体に関わる設定を行えます。
+1. Na Configuração Básica de Jogo, permite configurar o tamanho da tela, sprite do líder, fontes e outros!
 
-2. 最初のうちは全部を細かく触らなくても大丈夫です。
-　でも、
-　- ゲーム名
-　- ゲーム画面サイズ
-　- キャラクター設定（アニメパターン、デフォルト当たり判定）
-　- 使用フォント
-　あたりは見ておくと、ゲームの土台がつかみやすくなります。
+2. No começo, não é preciso ajustar tudo.
+　 Contudo, vale a pena dá uma olhada as seguintes configurações:
+　- Nome do Jogo
+　- Tamanho da Tela
+　- Configuração de Personagem (Animação, colisão padrão)
+　- Definir 4 fontes (1 Principal e 3 sub)
 
-3. なお、[基本システム]を使っている場合は、一部の見た目や初期設定が[ゲーム基本設定]ではなく、データベース(DB)側の設定で決まります。
-　[初期主人公画像]を変えたのに反映されない！ というときは、その可能性も考えてみてくださいね。
+3. Se você utiliza o Sistema Base, algumas alterações são controlados no Database e não na configuração básica.
+　 Por exemplo, o "Sprite de personagem inicial (Líder)" não faz nada com o Sistema Base.
 　
-　（たとえば[サンプルゲーム]や[基本システム空データ]の場合、可変DBのタイプ6で「パーティー設定」、タイプ0で「キャラごとの画像設定」を行う必要があります）
+　(Em Jogo de amostra ou em Sistema Base, mude o sprite do líder no VarDatabase Tipo 0 e para adicionar aliados no Tipo 6.
 ---
 TITLE:
-主人公の見た目変更
+Alterar Sprites do Líder
 COMMENT:
-【主人公の見た目変更は、使うデータによって設定場所が違います！】
+O local de alterar sprites, pode ser diferente dependendo dos dados! — Wolfarl
 
-【A. [サンプルゲーム]や[基本システム]を使っている場合】
-→ 「可変データベース」を開いて、タイプ0「主人公ステータス」から、特定のキャラクターの「歩行グラフィック画像」を変更できます。
-　そもそも[初期パーティーキャラ]を変えたいときは、「可変データベース」のタイプ6「パーティー情報」で変更してください。
-　※ [基本システム]では「ゲーム基本設定」から[初期主人公画像]を変更しても画像が変わりません！
+A. Se utiliza o Sistema Base de RPG ou Jogo de amostra:
+→ Abra o VarDatabase no tipo 0 (Líder inicial), para definir o sprite.
+　Para mudar os aliados, defina no VarDatabase tipo 6.
+　- Usar o Sprite Inicial do Líder na Conf. Básica do Jogo não vai fazer efeito!
 
-【B. [サンプルゲーム]や[基本システム]を使っていない場合】
-→ 「ゲーム基本設定」内の[初期主人公画像]で指定できます。
+B. Se utiliza "Dados Vazios":
+→ Defina no "Sprite de personagem inicial (Líder)" em Conf. Básica do Jogo.
 ---
 TITLE:
-Editor画面が小さいなら
+Definir tamanho da Janela do Editor
 COMMENT:
-【エディターの画面が小さいときは設定を変えてみよう！】
+Janelas estão pequenos demais? Faça ajuste nas Opções de Editor! — Wolfarl
 
-　オプション→「エディターオプション」から、ウィンドウのサイズ倍率を変更できます！
-　画面が小さい場合は、ウィンドウ倍率を「125％」にしてみるなど調整してみましょう。
+　Em Opções → Opções de Editor, pode alterar o tamanho da janela!
+　Se a tela está pequena, ajuste a Escala Geral para 125%.
 
-　特定のウィンドウだけを拡大したり、逆に特定のウィンドウだけ小さくしたりすることも可能です。
+　Pode ajustar janelas especifica também, portanto, faça ajuste de acordo com seu conforto.
 ---
 TITLE:
-ゲームデータを作成
+Criando Dados do Jogo
 COMMENT:
-【完成したら「ゲームデータ作成」で配布できる形に！】
+Satisfeito com jogo? É hora de distribuir! — Wolfarl
 
-1. 作ったゲームを遊んでもらえる形にまとめたいときは、メインウィンドウの「ファイル」→「ゲームデータ作成」を使います。
+1. Quando satisfeito com o estado do jogo, faça "Arquivo" → "Criar Dados do Jogo" no menu principal.
 
-2. これを行うと、配布用のゲームデータを出力できます。
-　ファイルの[暗号化]を行い、中身のデータを守ることもできます。
+2. Isso vai exportar os Dados do Jogo para distribuição.
+　Você pode codificar o jogo para proteger os conteúdos.
 
-3. 公開前には、テストプレイとは別に、「作成したゲームデータ側」でも一度ちゃんと起動確認しておくと安心ですよ。
+3. Antes fazer um lançamento, verifique que o jogo inicia corretamente e alguns voluntários para testar o jogo!
 
-※ [文字列操作]コマンドの[ファイルリスト取得]機能は、暗号化されたフォルダ内では読み込めなくなります。
-　この機能を使っている場合はご注意ください！
+- A função "Obter Lista de Arquivos" do comando "Definir String", não funciona em pasta codificados.
+Portanto, tenha cuidado ao usar esta função!
 ---
 TITLE:
-ファイル名は半角英数字
+Nome de arquivos com caractere básico
 COMMENT:
-【ファイル名は半角英数字がおすすめです！】
+Cuidado ao nomear os arquivos! — Wolfarl
 
-　ゲームデータ作成時、[暗号化]したい場合に、難しい漢字などを含むファイルだけがパッキングできなくなる可能性があります！
+　Durante a codificação dos dados, fique atento aos nomes dos arquivos! Caracteres com diacríticos [à, á, â, ã] não são lidos.
 
-　なので、すべてのファイル名は基本的に「半角英数字（記号）」のみにするのがおすすめですよ！
+　Portanto, nomeie os arquivos em inglês, com números e símbolos comuns.
 ---
 TITLE:
-基本システムって？
+Sobre o Sistema Base
 COMMENT:
-【[基本システム]は一般的なRPGを作るための土台です！】
+Sistema Base para criar um jogo de RPG! — Wolfarl
 
-　[基本システム]は、一般的なRPGを作るためのシステムで、「コモンイベント」と「データベース」で作られています。
+　Sistema Base é um sistema que contêm funções comuns de um jogo de RPG, compostos por Eventos comuns e Database.
 
-　最初から[移動時メニュー]や[戦闘処理]、[アイテム/お金の処理]、[パラメータ変化処理]などがある程度まとまっているので、RPGを作りたい人にとってはとても便利です！
+　O sistema inclue menu, processo de batalha, processo de item e ouro, processo de diversos parâmetros e entre outros. Muito conveniente para aqueles que querem criar um jogo estilo RPG!
+ 
+　Porém, como o sistema é extenso, pode ser difícil entender como funciona.
+　Utilize-o como está, se planeja fazer modificações, estude o sistema aos poucos para compreender melhor.
 
-　ただし、中身はかなり本格的なので、最初のうちは「全部を理解しよう」としなくても大丈夫です。
-　まずは使ってみて、もし改造などが必要になったら、少しずつ読んでいくのがおすすめです。
-
-　「すぐRPGを作り始めたい」なら[基本システム]、
-　「完全自作したい」なら[空データ]、
-　という考え方で選ぶと分かりやすいですよ。
+　Use o Sistema Base para um jogo estilo RPG.
+　Use o Dados vazios para criações próprias.
+　Dito isso, escolha de acordo com sua preferência.
 ---
 TITLE:
-空データから作りたい
+Criando Dados vazios
 COMMENT:
-【完全自作で作るなら[空データ]から！】
+Com dados vazios é perfeito para criar suas próprias criações! — Wolfarl
 
-　「Data」フォルダを消して「Editor.exe」を起動すると、[空データ]を作る画面を開くことができます。
-　サンプルデータがいらなくなったら、ぜひこの作り方も試してみてください。
+　Ao iniciar o Editor.exe, sem a pasta Data no mesmo local, será possível criar um novo dados.
+　Um pop-up perguntará qual tipo de dados deseja criar. Escolha a opção "Dados vazios"!
 
-　※ なお[基本システム]はかなり大きな仕組みなので、最初のうちは無理に流用や読解をしようとせず、完全な[空データ]から作る方が分かりやすい場合もあります！
+Por conta da estrutura complexas do Sistema Base, pode ser dífícil compreender e utilizar, por isso, crie um dados vazios para aprender melhor!
 ---
 TITLE:
-自作システム作りへ
+Criando um Sistema próprio
 COMMENT:
-【自作システムってどう作るの？】
+Como começar seu próprio Sistema? — Wolfarl
 
-　自作システムといっても、[マップ機能やマップイベントを使わない部分]の作りは、基本的には
+　Para fazer seu próprio sistema, não se deve criar usando eventos de mapa ou com função de mapa.
 
-　- [ピクチャ]で画像や文字列を表示する
-　- [キー入力]によってピクチャが動いたり、音が出たりする
-　- その過程で「位置」や「パラメータ」や「個数」などの保存・変更に[変数]や[データベース]が使われる
+  Em vez disso, as melhores práticas são:
+　- Exibir cadeias e imagem com o comando "Imagem".
+　- Mover a imagem de acordo com a tecla, com reprodução de som.
+　- Utilize o Database e variável para modificar e armazenar posição, parâmetros, valores, etc.
 
-　の3つの繰り返しで、かなり多くのものが作られています！
-　「メニュー」も「戦闘」も「アイテム処理」も、基本はこの考え方です！
+　Repetindo essas 3 práticas, vai permitir variadas criações!
+　O Menu, Sistema de batalha e processamento de itens funcionam assim!
 
-　なので、イベントコマンドをうまく使いこなせば、多くの2Dゲームの見た目が再現できるはずです。
+　Utilizando os eventos comuns corretamente, conseguirá recriar muitos jogos diferentes.
 
-　ただし、「マップ」や「マップイベント」などもからめて作るとなると、ウディタ特有の「クセ」が出てくるところもあります。
-　でも、そこは慣れと習熟です！ がんばってみてください！
+　Se utilizar funções de mapa e eventos de mapa, vai expor algumas peculiaridades do Woditor.
+　Por isso, caso o utilize, tenha paciência e se acostume!
 ---
 TITLE:
-タスクリストを使おう
+Sobre a Lista de Tarefa
 COMMENT:
-【次の作業を忘れそう、そんなときの[タスクリスト]！】
+Organize a suas tarefas! Para não esquecer de novo… — Wolfarl
 
-1.ゲームを作っていると、
-　「あとでこのイベントを直したい」
-　「このコモンイベントの中身を見直したい」
-　など、後でやりたいことがどんどん増えていきます。
+1. Durante o desenvolvimento, se você se encontrar em situações como:
+　"Preciso corrigir este evento depois…"
+　"Preciso revisar este evento comum também…"
+   E precisa anotar em algum lugar…
 
-2.そんなときに便利なのが[タスクリスト]！
-　思いついた作業メモをその場で残しておけるので、「何をするつもりだったか忘れた！」を防ぎやすくなります。
+2. A Lista de Tarefa pode ser a solução!
+　Colocando as tarefas na lista, pode impedir de esquecê-las.
 
-3.[タスクリスト]は、メインウィンドウの「表示」から開いて使えます。
-　作業中に気になったことが出てきたら、その場で1行だけでも書いておくのがおすすめです！
+3. Para abrir, faça "Visualizar" → "Lista de Tarefa" no menu superior.
+　Sempre adicione uma tarefa assim que puder e nunca depois!
 
-4.さらに、タスク項目に「マーカー」（[MapEv]、[ｺﾓﾝ]、みたいなボタンで入力される内容）を入れておくと、項目を[ダブルクリック]するだけで一瞬にその場所を開くことができます！
-　ブックマークとしても使えるので、覚えておきたい場所はどんどん登録しておきましょう！
+4. Pode marcar as tarefas com o botão "EvMap" e "comum", ao fazer clique duplo nela, irá pular até a localização.
+　Marcadores funciona como marcador de registro. Então use para lembrar da localização!
 ---
 TITLE:
-もっと知りたい人は…
+Outras informações.
 COMMENT:
-【マニュアルにもまだ見ぬ機能や裏技がいっぱい！】
+O Manual está cheios de secretos e funções! Bora explorar? — Wolfarl
 
-　ここまでお話ししたのはあくまでほんの一部！
-　公式マニュアルにもエディターの中にも、まだ見ぬ機能や裏技はいっぱいあります！
-　気になる方は、マニュアルの方もぜひ読んでみてください！
-　
-[マニュアルページ]
+　Aqui apenas foi discutido uma pequena parte do manual!
+　Há vários secretos e funções, no manual oficial do Woditor
+　Se interessado, por favor dê uma olhada, pode te ajudar bastante!
+
+Link do Manual
 https://smokingwolf.github.io/tool_wolf_rpg_editor/help/
+(Em japonês)
 
-　これからもあなたのゲーム開発ライフ、応援しています！
+　Isso é tudo! Agora curta o desenvolvimento do seu jogo com coração!

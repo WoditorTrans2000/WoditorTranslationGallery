@@ -8,7 +8,7 @@
 7:Escolha inicial (0,1,2...)
 8:Tamanho da Fonte Base
 9:Velo. da Mensagem (X Letras/segundos)
-10:Espera da Mensagem (X Frames)
+10:Espera de Mensagem (X Frames)
 11:Velo. do String (X Letras/segundos)
 12:[L] Mensagem ativo? (1:ON)
 13:[L] Evento ativo? (1:ON)
@@ -22,7 +22,7 @@
 21:Sombrear String? (0:OFF,1+:ON)
 22:Modo de Mistura do Cursor (0:Normal,1:Adicionar)
 23:Tamanho da anotações Ruby
-24:[L] Dados do Save lidos? (1:Sim 0:Não)
+24:[L] Arquivos de Save existe? (1:Sim 0:Não)
 25:Save atual (0+)
 26:Margem da Janela de Escolha X
 27:Margem da Janela de Escolha Y
@@ -33,14 +33,14 @@
 32:[L] FPS da Tela (Cada segundos)
 33:Frameskip (0 até 2)
 34:Correção Y (px) do personagem [-(Tile -1) até 0]
-35:[L]Líder em movi.? (1:Sim) *Entre as tiles?
+35:[L]Líder em movi.? (1:Sim 0:Não)
 36:Sombra do Líder (Sys9)
 37:Separação do grupo (Passos)
-38:Entrada durante Teclado [1:Mouse e Toque +2:Botão]
-39:[L]Entrada do Teclado (0:Entrado -1:Cancelado)
-40:Entrada do Teclado X
-41:Entrada do Teclado Y
-42:Entrada do Teclado Anti-Aliasing (0:OFF/1:ON/2+ Limite)
+38:Entrada durante o Teclado [1:Mouse e Toque +2:Botão]
+39:[L]Entrada de Teclado (0:Entrado -1:Cancelado)
+40:Entrada de Teclado X
+41:Entrada de Teclado Y
+42:Entrada de Teclado Anti-Aliasing (0:OFF/1:ON/2+ Limite)
 43:[L]Net/Tamanho instalado (bytes)
 44:[L]Net/Tam. estimado (byte) (-1:Incógnita)
 45:[L]Net/Velocidade de Download
@@ -52,21 +52,21 @@
 51:◆ Configuração das teclas abaixo ◆
 52:Confimar (Teclas)
 53:Cancelar (Teclas)
-54:Sub key (Teclas)
+54:Sub (Teclas)
 55:Confirmar (Botão)
 56:Cancelar (Botão)
-57:Sub key (Botão)
+57:Sub (Botão)
 58:◆[Fim] Configuração das teclas◆
 59:Repetir tecla confirmar? (1=ON)
 60:Repetir tecla cancelar? (1=ON)
-61:Número da névoa (SysDB 13)
-62:Velocidade da névoa X
-63:Velocidade da névoa Y
-64:Modo da névoa (0:Normal 1:Adicionar 2:Subtrair)
-65:Opacidade da névoa (0 até 255)
-66:Número do fundo (Sys13)
-67:Velocidade do fundo X
-68:Velocidade do fundo Y
+61:Número de névoa (SysDB 13)
+62:Velocidade de névoa X
+63:Velocidade de névoa Y
+64:Modo de névoa (0:Normal 1:Adicionar 2:Subtrair)
+65:Opacidade de névoa (0 até 255)
+66:Número de fundo (Sys13)
+67:Velocidade de fundo X
+68:Velocidade de fundo Y
 69: -----
 70: -----
 71:Mouse X
@@ -91,8 +91,8 @@
 90:Sombra do seguidor 4 (-1:Líder)
 91:Sombra do seguidor 5 (-1:Líder)
 92: -----
-93:Dist. do BGM tocado [±255]
-94:Dist. do BGS tocando  (Ch=Sys99) [±255]
+93:Dist. do BGM tocando [±255]
+94:Dist. do BGS tocando (Ch=Sys99) [±255]
 95:Vol. do BGM tocando (±255)
 96:Tempo/freq. da BGM tocando (±255)
 97:Vol. do BGS tocando (Ch=Sys99) (%)
@@ -138,7 +138,7 @@
 137:Escala da Janela (%) (-1=Auto)
 138:Modo de tela (0:Janela/1;Virtual/2:Cheio)
 139:[P]Exibe o mapa inteiro quando reduzir? (1:ON)
-140:Modo de escala da Janela (0:Nítido/1:Suave)
+140:Modo de Escala de Janela (0:Nítido/1:Suave)
 141:[P]Linguagem do Sistema (0:JA/1:EN)
 142: -----
 143:[L]Comando Pro disponível? (1:SIM)
@@ -161,7 +161,7 @@
 160:[L] Número Máximo de Camada
 161: -----
 162: -----
-163:ﾀｯﾁ操作ﾏｳｽ変換[1=ON/ﾀｯﾁﾃﾞﾊﾞｲｽ用]
+163:Converter Toque em Mouse? (1:ON) 
 164: -----
 165: -----
 166: -----

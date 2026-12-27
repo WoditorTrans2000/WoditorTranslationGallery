@@ -30,17 +30,17 @@ The version of the dll being translated and from the latest folder is **3.731**.
 
 🇧🇷 pt-BR - 100% - Sendo feito por [Woditortrans2000](https://github.com/WoditorTrans2000).
 
-MENU - 99%
+MENU - 100%
 
-DIALOG - 98%
+DIALOG - 100%
 
-STRINGTABLE - 95%
+STRINGTABLE - 100%
 
-Start Guide (ETC1691.bin) - 0%
+Start Guide (ETC1691.bin) - 100%
 
 SystemString.txt - 100%
 
-SystemValue.txt - 99%
+SystemValue.txt - 100%
 
 🇺🇸 en-US - 100% - Translation being done by [Yumu](https://github.com/yumunet) and Edited by [Anya and Lolo](https://github.com/Anya-and-Lolo).
 
