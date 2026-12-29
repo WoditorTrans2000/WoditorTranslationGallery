@@ -5,7 +5,7 @@ There are two way to translate WolfRPGEditor:
 ### 1. By modifying the Editor.exe
 
 By doing this way, you will have to translate all new or previous versions.
-<br>This method is available in all versions, as you will be editing the program itself.<br>However, older versions cannot be totally translated and there is also a risk that they may get corrupted when edited.
+<br>This method is available in all versions, as you will be editing the program itself.<br>However, older versions cannot be totally translated and there is also a risk of getting corrupted when edited.
 
 Download the Editor [here](https://silversecond.com/WolfRPGEditor/Download.shtml)
 
@@ -19,9 +19,9 @@ Download the dll [here](https://silversecond.com/WolfRPGEditor/Download.shtml#dl
 
 ## Contribution
 
-As it's a very recent project, I'm still looking for a way for other people to contribute to the repository.
+I'm still trying to find a way for other people to contribute to the repository.
 
-For now, this is the way to go if you've translated WolfRPGEditor into another language and it's not here. If you translated a language that didn't have a folder in the repository, make a fork and add the folder of said translation and, after that, do a pull request.
+For now, this is the way to go. If you translated a language that didn't have a folder in the repository, make a fork and add the folder of said translation, after that, do a pull request.
 
 You can either complete the .rc that needs to be completed or use another translation to translate from another language. If you do this, give credit to the author of the translation you're using.
 
@@ -30,6 +30,8 @@ Let me know if you find a translation is not archived here. (Completed or not).
 ## How to use
 
 If you want to translate the WolfRPGEditor to another language and want to use the .rc files from here.
+
+On the other hand, if you want a basic guide to [get started](https://github.com/yumunet/WoditorTranslationGallery/wiki/Get-started). (From Yumunet fork)
 
 First you need the following:
 
@@ -55,7 +57,7 @@ When you have finished translating or want to test it, in **Resource Hacker** op
 
 ![Show command](https://github.com/user-attachments/assets/10fa51bf-4c52-4d74-9e6b-ae17492b7b38)
 
-In the Dialog you can adjust the UI if a text get chopped. However, I don't recommend that, because it can cause corruption and the extended styles to be deleted.
+In the Dialog you can adjust the UI if a text get chopped. However, I don't recommend it, due possible corruption and the extended styles to be deleted.
 Instead, use [Visual studio to adjust UI](https://github.com/yumunet/WoditorTranslationGallery/wiki/Edit-dialog-boxes-with-Visual-Studio)(Credit:Yumunet).
 
 When you finishing everything, click **Save (Ctrl+S)**. It gonna ask you if want saves as .rec or a .rc. Please choose the .rec one.
@@ -76,11 +78,11 @@ If not, then see the following solution:
 > - The dll file is named "Editor.Lang.dll"?
 > - Open an untranslated .dll and perform **“Action” -> “Add from to resource file”**, choose the translated .dll and replace only the Menu, Dialog and String Table. This may seem strange, but sometimes it works.
 
-In the screenshot there's a missing font, this is because i using Linux not Windows, but you shouldn't have any problems if you use Windows.
+In the screenshot there are missing font, this is because it's using Linux not Windows, but you shouldn't have any problem if you're using Windows.
 
 ### Updating the translation to a new version
 
-If you want to update to a new version, do the following:
+If you want to update, do the following:
 
 Create a new **blank script (Ctrl + N)** in the Resource Hacker, **“Action” -> “Add from to resource file”** choose the new version of the untranslated dll and then add the Menu, Dialog and String Table resources.
 
